@@ -1,0 +1,201 @@
+requirement_id,project_id,requirement_text,status,total_tests,passed_tests
+1,1,Validate mandatory fields,Implemented,2,1
+2,1,Match vendor identifiers,Implemented,2,1
+3,1,Report adoption,Approved,2,1
+4,1,Capture approval,Implemented,2,2
+5,1,Route exceptions,Implemented,2,2
+6,1,Check currency,Approved,2,1
+7,1,Prevent duplicates,Draft,2,0
+8,1,Control retirement,Draft,2,0
+9,1,Reconcile spend,Implemented,2,1
+10,1,Protect release,Approved,2,2
+11,2,Validate mandatory fields,Implemented,2,1
+12,2,Match vendor identifiers,Approved,2,0
+13,2,Report adoption,Implemented,2,1
+14,2,Capture approval,Implemented,2,2
+15,2,Route exceptions,Implemented,2,2
+16,2,Check currency,Implemented,2,2
+17,2,Prevent duplicates,Implemented,2,2
+18,2,Control retirement,Implemented,2,2
+19,2,Reconcile spend,Implemented,2,2
+20,2,Protect release,Implemented,2,2
+21,3,Validate mandatory fields,Implemented,2,1
+22,3,Match vendor identifiers,Approved,2,1
+23,3,Report adoption,Approved,2,1
+24,3,Capture approval,Approved,2,1
+25,3,Route exceptions,Implemented,2,2
+26,3,Check currency,Approved,2,2
+27,3,Prevent duplicates,Implemented,2,2
+28,3,Control retirement,Approved,2,1
+29,3,Reconcile spend,Implemented,2,1
+30,3,Protect release,Approved,2,1
+31,4,Validate mandatory fields,Implemented,2,2
+32,4,Match vendor identifiers,Implemented,2,2
+33,4,Report adoption,Approved,2,2
+34,4,Capture approval,Implemented,2,2
+35,4,Route exceptions,Implemented,2,2
+36,4,Check currency,Implemented,2,2
+37,4,Prevent duplicates,Implemented,2,2
+38,4,Control retirement,Approved,2,1
+39,4,Reconcile spend,Implemented,2,2
+40,4,Protect release,Implemented,2,2
+41,5,Validate mandatory fields,Approved,2,2
+42,5,Match vendor identifiers,Implemented,2,2
+43,5,Report adoption,Implemented,2,2
+44,5,Capture approval,Approved,2,1
+45,5,Route exceptions,Draft,2,0
+46,5,Check currency,Draft,2,0
+47,5,Prevent duplicates,Implemented,2,2
+48,5,Control retirement,Implemented,2,2
+49,5,Reconcile spend,Draft,2,0
+50,5,Protect release,Approved,2,1
+51,6,Validate mandatory fields,Implemented,2,1
+52,6,Match vendor identifiers,Implemented,2,0
+53,6,Report adoption,Implemented,2,2
+54,6,Capture approval,Approved,2,2
+55,6,Route exceptions,Implemented,2,1
+56,6,Check currency,Implemented,2,1
+57,6,Prevent duplicates,Implemented,2,2
+58,6,Control retirement,Approved,2,2
+59,6,Reconcile spend,Approved,2,1
+60,6,Protect release,Implemented,2,2
+61,7,Validate mandatory fields,Approved,2,2
+62,7,Match vendor identifiers,Approved,2,1
+63,7,Report adoption,Approved,2,2
+64,7,Capture approval,Implemented,2,0
+65,7,Route exceptions,Approved,2,2
+66,7,Check currency,Approved,2,2
+67,7,Prevent duplicates,Implemented,2,2
+68,7,Control retirement,Implemented,2,0
+69,7,Reconcile spend,Approved,2,1
+70,7,Protect release,Approved,2,1
+71,8,Validate mandatory fields,Implemented,2,2
+72,8,Match vendor identifiers,Approved,2,2
+73,8,Report adoption,Implemented,2,1
+74,8,Capture approval,Implemented,2,2
+75,8,Route exceptions,Implemented,2,2
+76,8,Check currency,Implemented,2,2
+77,8,Prevent duplicates,Approved,2,2
+78,8,Control retirement,Implemented,2,2
+79,8,Reconcile spend,Implemented,2,2
+80,8,Protect release,Implemented,2,2
+81,9,Validate mandatory fields,Approved,2,1
+82,9,Match vendor identifiers,Implemented,2,1
+83,9,Report adoption,Implemented,2,1
+84,9,Capture approval,Draft,2,0
+85,9,Route exceptions,Approved,2,1
+86,9,Check currency,Approved,2,1
+87,9,Prevent duplicates,Implemented,2,1
+88,9,Control retirement,Implemented,2,2
+89,9,Reconcile spend,Approved,2,2
+90,9,Protect release,Implemented,2,2
+91,10,Validate mandatory fields,Implemented,2,2
+92,10,Match vendor identifiers,Approved,2,1
+93,10,Report adoption,Implemented,2,2
+94,10,Capture approval,Draft,2,0
+95,10,Route exceptions,Implemented,2,2
+96,10,Check currency,Implemented,2,2
+97,10,Prevent duplicates,Implemented,2,1
+98,10,Control retirement,Implemented,2,1
+99,10,Reconcile spend,Implemented,2,2
+100,10,Protect release,Implemented,2,2
+101,11,Validate mandatory fields,Approved,2,1
+102,11,Match vendor identifiers,Implemented,2,2
+103,11,Report adoption,Implemented,2,1
+104,11,Capture approval,Implemented,2,1
+105,11,Route exceptions,Implemented,2,2
+106,11,Check currency,Implemented,2,2
+107,11,Prevent duplicates,Approved,2,2
+108,11,Control retirement,Draft,2,0
+109,11,Reconcile spend,Implemented,2,2
+110,11,Protect release,Approved,2,2
+111,12,Validate mandatory fields,Approved,2,2
+112,12,Match vendor identifiers,Implemented,2,2
+113,12,Report adoption,Implemented,2,1
+114,12,Capture approval,Implemented,2,2
+115,12,Route exceptions,Implemented,2,1
+116,12,Check currency,Implemented,2,2
+117,12,Prevent duplicates,Implemented,2,1
+118,12,Control retirement,Implemented,2,1
+119,12,Reconcile spend,Implemented,2,2
+120,12,Protect release,Implemented,2,0
+121,13,Validate mandatory fields,Implemented,2,1
+122,13,Match vendor identifiers,Implemented,2,2
+123,13,Report adoption,Approved,2,2
+124,13,Capture approval,Approved,2,2
+125,13,Route exceptions,Approved,2,1
+126,13,Check currency,Implemented,2,2
+127,13,Prevent duplicates,Draft,2,0
+128,13,Control retirement,Draft,2,0
+129,13,Reconcile spend,Draft,2,0
+130,13,Protect release,Implemented,2,1
+131,14,Validate mandatory fields,Implemented,2,2
+132,14,Match vendor identifiers,Implemented,2,2
+133,14,Report adoption,Draft,2,0
+134,14,Capture approval,Approved,2,2
+135,14,Route exceptions,Implemented,2,1
+136,14,Check currency,Approved,2,1
+137,14,Prevent duplicates,Implemented,2,2
+138,14,Control retirement,Implemented,2,2
+139,14,Reconcile spend,Approved,2,2
+140,14,Protect release,Implemented,2,2
+141,15,Validate mandatory fields,Implemented,2,2
+142,15,Match vendor identifiers,Draft,2,0
+143,15,Report adoption,Approved,2,2
+144,15,Capture approval,Implemented,2,2
+145,15,Route exceptions,Implemented,2,1
+146,15,Check currency,Implemented,2,1
+147,15,Prevent duplicates,Approved,2,2
+148,15,Control retirement,Implemented,2,1
+149,15,Reconcile spend,Implemented,2,2
+150,15,Protect release,Draft,2,0
+151,16,Validate mandatory fields,Implemented,2,1
+152,16,Match vendor identifiers,Draft,2,0
+153,16,Report adoption,Implemented,2,1
+154,16,Capture approval,Approved,2,1
+155,16,Route exceptions,Implemented,2,1
+156,16,Check currency,Approved,2,2
+157,16,Prevent duplicates,Implemented,2,2
+158,16,Control retirement,Implemented,2,2
+159,16,Reconcile spend,Approved,2,1
+160,16,Protect release,Implemented,2,2
+161,17,Validate mandatory fields,Approved,2,2
+162,17,Match vendor identifiers,Approved,2,2
+163,17,Report adoption,Approved,2,0
+164,17,Capture approval,Approved,2,2
+165,17,Route exceptions,Approved,2,1
+166,17,Check currency,Approved,2,2
+167,17,Prevent duplicates,Implemented,2,2
+168,17,Control retirement,Approved,2,2
+169,17,Reconcile spend,Approved,2,1
+170,17,Protect release,Implemented,2,1
+171,18,Validate mandatory fields,Implemented,2,2
+172,18,Match vendor identifiers,Implemented,2,2
+173,18,Report adoption,Approved,2,2
+174,18,Capture approval,Implemented,2,1
+175,18,Route exceptions,Approved,2,2
+176,18,Check currency,Approved,2,2
+177,18,Prevent duplicates,Implemented,2,1
+178,18,Control retirement,Implemented,2,2
+179,18,Reconcile spend,Implemented,2,2
+180,18,Protect release,Approved,2,2
+181,19,Validate mandatory fields,Approved,2,2
+182,19,Match vendor identifiers,Draft,2,0
+183,19,Report adoption,Approved,2,2
+184,19,Capture approval,Implemented,2,2
+185,19,Route exceptions,Draft,2,0
+186,19,Check currency,Implemented,2,1
+187,19,Prevent duplicates,Draft,2,0
+188,19,Control retirement,Implemented,2,2
+189,19,Reconcile spend,Approved,2,2
+190,19,Protect release,Implemented,2,2
+191,20,Validate mandatory fields,Approved,2,0
+192,20,Match vendor identifiers,Approved,2,1
+193,20,Report adoption,Approved,2,2
+194,20,Capture approval,Approved,2,2
+195,20,Route exceptions,Implemented,2,2
+196,20,Check currency,Implemented,2,2
+197,20,Prevent duplicates,Implemented,2,2
+198,20,Control retirement,Implemented,2,1
+199,20,Reconcile spend,Approved,2,2
+200,20,Protect release,Approved,2,0

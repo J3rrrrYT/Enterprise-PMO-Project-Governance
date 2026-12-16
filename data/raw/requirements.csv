@@ -1,0 +1,201 @@
+requirement_id,project_id,requirement_text,priority,status,acceptance_criteria
+1,1,Validate mandatory fields,Should Have,Implemented,Reject blank identifiers and record the field name
+2,1,Match vendor identifiers,Could Have,Implemented,Route unknown codes to review before publication
+3,1,Report adoption,Should Have,Approved,Divide total active by eligible and suppress a zero denominator
+4,1,Capture approval,Must Have,Implemented,"Store reviewer and time, reject self approval"
+5,1,Route exceptions,Could Have,Implemented,Assign an owner and block unassigned cases
+6,1,Check currency,Must Have,Approved,Quarantine mismatches and accept matching ISO codes
+7,1,Prevent duplicates,Must Have,Draft,Reject a second load of the same batch key
+8,1,Control retirement,Could Have,Draft,Block new subscriptions while retaining servicing history
+9,1,Reconcile spend,Could Have,Implemented,Flag actual above plan and retain the signed difference
+10,1,Protect release,Must Have,Approved,Block promotion if any mandatory case fails
+11,2,Validate mandatory fields,Must Have,Implemented,Reject blank identifiers and record the field name
+12,2,Match vendor identifiers,Should Have,Approved,Route unknown codes to review before publication
+13,2,Report adoption,Should Have,Implemented,Divide total active by eligible and suppress a zero denominator
+14,2,Capture approval,Could Have,Implemented,"Store reviewer and time, reject self approval"
+15,2,Route exceptions,Must Have,Implemented,Assign an owner and block unassigned cases
+16,2,Check currency,Should Have,Implemented,Quarantine mismatches and accept matching ISO codes
+17,2,Prevent duplicates,Should Have,Implemented,Reject a second load of the same batch key
+18,2,Control retirement,Could Have,Implemented,Block new subscriptions while retaining servicing history
+19,2,Reconcile spend,Could Have,Implemented,Flag actual above plan and retain the signed difference
+20,2,Protect release,Should Have,Implemented,Block promotion if any mandatory case fails
+21,3,Validate mandatory fields,Should Have,Implemented,Reject blank identifiers and record the field name
+22,3,Match vendor identifiers,Could Have,Approved,Route unknown codes to review before publication
+23,3,Report adoption,Should Have,Approved,Divide total active by eligible and suppress a zero denominator
+24,3,Capture approval,Should Have,Approved,"Store reviewer and time, reject self approval"
+25,3,Route exceptions,Must Have,Implemented,Assign an owner and block unassigned cases
+26,3,Check currency,Should Have,Approved,Quarantine mismatches and accept matching ISO codes
+27,3,Prevent duplicates,Must Have,Implemented,Reject a second load of the same batch key
+28,3,Control retirement,Should Have,Approved,Block new subscriptions while retaining servicing history
+29,3,Reconcile spend,Should Have,Implemented,Flag actual above plan and retain the signed difference
+30,3,Protect release,Could Have,Approved,Block promotion if any mandatory case fails
+31,4,Validate mandatory fields,Could Have,Implemented,Reject blank identifiers and record the field name
+32,4,Match vendor identifiers,Must Have,Implemented,Route unknown codes to review before publication
+33,4,Report adoption,Should Have,Approved,Divide total active by eligible and suppress a zero denominator
+34,4,Capture approval,Should Have,Implemented,"Store reviewer and time, reject self approval"
+35,4,Route exceptions,Could Have,Implemented,Assign an owner and block unassigned cases
+36,4,Check currency,Should Have,Implemented,Quarantine mismatches and accept matching ISO codes
+37,4,Prevent duplicates,Should Have,Implemented,Reject a second load of the same batch key
+38,4,Control retirement,Must Have,Approved,Block new subscriptions while retaining servicing history
+39,4,Reconcile spend,Could Have,Implemented,Flag actual above plan and retain the signed difference
+40,4,Protect release,Should Have,Implemented,Block promotion if any mandatory case fails
+41,5,Validate mandatory fields,Must Have,Approved,Reject blank identifiers and record the field name
+42,5,Match vendor identifiers,Must Have,Implemented,Route unknown codes to review before publication
+43,5,Report adoption,Must Have,Implemented,Divide total active by eligible and suppress a zero denominator
+44,5,Capture approval,Should Have,Approved,"Store reviewer and time, reject self approval"
+45,5,Route exceptions,Could Have,Draft,Assign an owner and block unassigned cases
+46,5,Check currency,Must Have,Draft,Quarantine mismatches and accept matching ISO codes
+47,5,Prevent duplicates,Should Have,Implemented,Reject a second load of the same batch key
+48,5,Control retirement,Should Have,Implemented,Block new subscriptions while retaining servicing history
+49,5,Reconcile spend,Should Have,Draft,Flag actual above plan and retain the signed difference
+50,5,Protect release,Must Have,Approved,Block promotion if any mandatory case fails
+51,6,Validate mandatory fields,Must Have,Implemented,Reject blank identifiers and record the field name
+52,6,Match vendor identifiers,Must Have,Implemented,Route unknown codes to review before publication
+53,6,Report adoption,Should Have,Implemented,Divide total active by eligible and suppress a zero denominator
+54,6,Capture approval,Could Have,Approved,"Store reviewer and time, reject self approval"
+55,6,Route exceptions,Must Have,Implemented,Assign an owner and block unassigned cases
+56,6,Check currency,Must Have,Implemented,Quarantine mismatches and accept matching ISO codes
+57,6,Prevent duplicates,Could Have,Implemented,Reject a second load of the same batch key
+58,6,Control retirement,Should Have,Approved,Block new subscriptions while retaining servicing history
+59,6,Reconcile spend,Should Have,Approved,Flag actual above plan and retain the signed difference
+60,6,Protect release,Could Have,Implemented,Block promotion if any mandatory case fails
+61,7,Validate mandatory fields,Must Have,Approved,Reject blank identifiers and record the field name
+62,7,Match vendor identifiers,Must Have,Approved,Route unknown codes to review before publication
+63,7,Report adoption,Could Have,Approved,Divide total active by eligible and suppress a zero denominator
+64,7,Capture approval,Must Have,Implemented,"Store reviewer and time, reject self approval"
+65,7,Route exceptions,Must Have,Approved,Assign an owner and block unassigned cases
+66,7,Check currency,Could Have,Approved,Quarantine mismatches and accept matching ISO codes
+67,7,Prevent duplicates,Must Have,Implemented,Reject a second load of the same batch key
+68,7,Control retirement,Could Have,Implemented,Block new subscriptions while retaining servicing history
+69,7,Reconcile spend,Must Have,Approved,Flag actual above plan and retain the signed difference
+70,7,Protect release,Must Have,Approved,Block promotion if any mandatory case fails
+71,8,Validate mandatory fields,Could Have,Implemented,Reject blank identifiers and record the field name
+72,8,Match vendor identifiers,Must Have,Approved,Route unknown codes to review before publication
+73,8,Report adoption,Could Have,Implemented,Divide total active by eligible and suppress a zero denominator
+74,8,Capture approval,Must Have,Implemented,"Store reviewer and time, reject self approval"
+75,8,Route exceptions,Could Have,Implemented,Assign an owner and block unassigned cases
+76,8,Check currency,Should Have,Implemented,Quarantine mismatches and accept matching ISO codes
+77,8,Prevent duplicates,Could Have,Approved,Reject a second load of the same batch key
+78,8,Control retirement,Should Have,Implemented,Block new subscriptions while retaining servicing history
+79,8,Reconcile spend,Could Have,Implemented,Flag actual above plan and retain the signed difference
+80,8,Protect release,Could Have,Implemented,Block promotion if any mandatory case fails
+81,9,Validate mandatory fields,Could Have,Approved,Reject blank identifiers and record the field name
+82,9,Match vendor identifiers,Should Have,Implemented,Route unknown codes to review before publication
+83,9,Report adoption,Could Have,Implemented,Divide total active by eligible and suppress a zero denominator
+84,9,Capture approval,Must Have,Draft,"Store reviewer and time, reject self approval"
+85,9,Route exceptions,Should Have,Approved,Assign an owner and block unassigned cases
+86,9,Check currency,Could Have,Approved,Quarantine mismatches and accept matching ISO codes
+87,9,Prevent duplicates,Could Have,Implemented,Reject a second load of the same batch key
+88,9,Control retirement,Must Have,Implemented,Block new subscriptions while retaining servicing history
+89,9,Reconcile spend,Could Have,Approved,Flag actual above plan and retain the signed difference
+90,9,Protect release,Could Have,Implemented,Block promotion if any mandatory case fails
+91,10,Validate mandatory fields,Must Have,Implemented,Reject blank identifiers and record the field name
+92,10,Match vendor identifiers,Could Have,Approved,Route unknown codes to review before publication
+93,10,Report adoption,Should Have,Implemented,Divide total active by eligible and suppress a zero denominator
+94,10,Capture approval,Must Have,Draft,"Store reviewer and time, reject self approval"
+95,10,Route exceptions,Must Have,Implemented,Assign an owner and block unassigned cases
+96,10,Check currency,Must Have,Implemented,Quarantine mismatches and accept matching ISO codes
+97,10,Prevent duplicates,Must Have,Implemented,Reject a second load of the same batch key
+98,10,Control retirement,Must Have,Implemented,Block new subscriptions while retaining servicing history
+99,10,Reconcile spend,Could Have,Implemented,Flag actual above plan and retain the signed difference
+100,10,Protect release,Could Have,Implemented,Block promotion if any mandatory case fails
+101,11,Validate mandatory fields,Should Have,Approved,Reject blank identifiers and record the field name
+102,11,Match vendor identifiers,Must Have,Implemented,Route unknown codes to review before publication
+103,11,Report adoption,Could Have,Implemented,Divide total active by eligible and suppress a zero denominator
+104,11,Capture approval,Should Have,Implemented,"Store reviewer and time, reject self approval"
+105,11,Route exceptions,Should Have,Implemented,Assign an owner and block unassigned cases
+106,11,Check currency,Should Have,Implemented,Quarantine mismatches and accept matching ISO codes
+107,11,Prevent duplicates,Could Have,Approved,Reject a second load of the same batch key
+108,11,Control retirement,Could Have,Draft,Block new subscriptions while retaining servicing history
+109,11,Reconcile spend,Must Have,Implemented,Flag actual above plan and retain the signed difference
+110,11,Protect release,Must Have,Approved,Block promotion if any mandatory case fails
+111,12,Validate mandatory fields,Could Have,Approved,Reject blank identifiers and record the field name
+112,12,Match vendor identifiers,Could Have,Implemented,Route unknown codes to review before publication
+113,12,Report adoption,Could Have,Implemented,Divide total active by eligible and suppress a zero denominator
+114,12,Capture approval,Could Have,Implemented,"Store reviewer and time, reject self approval"
+115,12,Route exceptions,Could Have,Implemented,Assign an owner and block unassigned cases
+116,12,Check currency,Could Have,Implemented,Quarantine mismatches and accept matching ISO codes
+117,12,Prevent duplicates,Must Have,Implemented,Reject a second load of the same batch key
+118,12,Control retirement,Should Have,Implemented,Block new subscriptions while retaining servicing history
+119,12,Reconcile spend,Could Have,Implemented,Flag actual above plan and retain the signed difference
+120,12,Protect release,Should Have,Implemented,Block promotion if any mandatory case fails
+121,13,Validate mandatory fields,Should Have,Implemented,Reject blank identifiers and record the field name
+122,13,Match vendor identifiers,Could Have,Implemented,Route unknown codes to review before publication
+123,13,Report adoption,Could Have,Approved,Divide total active by eligible and suppress a zero denominator
+124,13,Capture approval,Must Have,Approved,"Store reviewer and time, reject self approval"
+125,13,Route exceptions,Could Have,Approved,Assign an owner and block unassigned cases
+126,13,Check currency,Should Have,Implemented,Quarantine mismatches and accept matching ISO codes
+127,13,Prevent duplicates,Could Have,Draft,Reject a second load of the same batch key
+128,13,Control retirement,Could Have,Draft,Block new subscriptions while retaining servicing history
+129,13,Reconcile spend,Should Have,Draft,Flag actual above plan and retain the signed difference
+130,13,Protect release,Must Have,Implemented,Block promotion if any mandatory case fails
+131,14,Validate mandatory fields,Could Have,Implemented,Reject blank identifiers and record the field name
+132,14,Match vendor identifiers,Could Have,Implemented,Route unknown codes to review before publication
+133,14,Report adoption,Must Have,Draft,Divide total active by eligible and suppress a zero denominator
+134,14,Capture approval,Should Have,Approved,"Store reviewer and time, reject self approval"
+135,14,Route exceptions,Should Have,Implemented,Assign an owner and block unassigned cases
+136,14,Check currency,Must Have,Approved,Quarantine mismatches and accept matching ISO codes
+137,14,Prevent duplicates,Must Have,Implemented,Reject a second load of the same batch key
+138,14,Control retirement,Must Have,Implemented,Block new subscriptions while retaining servicing history
+139,14,Reconcile spend,Should Have,Approved,Flag actual above plan and retain the signed difference
+140,14,Protect release,Must Have,Implemented,Block promotion if any mandatory case fails
+141,15,Validate mandatory fields,Must Have,Implemented,Reject blank identifiers and record the field name
+142,15,Match vendor identifiers,Should Have,Draft,Route unknown codes to review before publication
+143,15,Report adoption,Should Have,Approved,Divide total active by eligible and suppress a zero denominator
+144,15,Capture approval,Should Have,Implemented,"Store reviewer and time, reject self approval"
+145,15,Route exceptions,Must Have,Implemented,Assign an owner and block unassigned cases
+146,15,Check currency,Must Have,Implemented,Quarantine mismatches and accept matching ISO codes
+147,15,Prevent duplicates,Must Have,Approved,Reject a second load of the same batch key
+148,15,Control retirement,Should Have,Implemented,Block new subscriptions while retaining servicing history
+149,15,Reconcile spend,Should Have,Implemented,Flag actual above plan and retain the signed difference
+150,15,Protect release,Must Have,Draft,Block promotion if any mandatory case fails
+151,16,Validate mandatory fields,Should Have,Implemented,Reject blank identifiers and record the field name
+152,16,Match vendor identifiers,Could Have,Draft,Route unknown codes to review before publication
+153,16,Report adoption,Should Have,Implemented,Divide total active by eligible and suppress a zero denominator
+154,16,Capture approval,Must Have,Approved,"Store reviewer and time, reject self approval"
+155,16,Route exceptions,Could Have,Implemented,Assign an owner and block unassigned cases
+156,16,Check currency,Should Have,Approved,Quarantine mismatches and accept matching ISO codes
+157,16,Prevent duplicates,Could Have,Implemented,Reject a second load of the same batch key
+158,16,Control retirement,Must Have,Implemented,Block new subscriptions while retaining servicing history
+159,16,Reconcile spend,Should Have,Approved,Flag actual above plan and retain the signed difference
+160,16,Protect release,Must Have,Implemented,Block promotion if any mandatory case fails
+161,17,Validate mandatory fields,Must Have,Approved,Reject blank identifiers and record the field name
+162,17,Match vendor identifiers,Should Have,Approved,Route unknown codes to review before publication
+163,17,Report adoption,Must Have,Approved,Divide total active by eligible and suppress a zero denominator
+164,17,Capture approval,Should Have,Approved,"Store reviewer and time, reject self approval"
+165,17,Route exceptions,Should Have,Approved,Assign an owner and block unassigned cases
+166,17,Check currency,Should Have,Approved,Quarantine mismatches and accept matching ISO codes
+167,17,Prevent duplicates,Could Have,Implemented,Reject a second load of the same batch key
+168,17,Control retirement,Could Have,Approved,Block new subscriptions while retaining servicing history
+169,17,Reconcile spend,Must Have,Approved,Flag actual above plan and retain the signed difference
+170,17,Protect release,Must Have,Implemented,Block promotion if any mandatory case fails
+171,18,Validate mandatory fields,Must Have,Implemented,Reject blank identifiers and record the field name
+172,18,Match vendor identifiers,Could Have,Implemented,Route unknown codes to review before publication
+173,18,Report adoption,Must Have,Approved,Divide total active by eligible and suppress a zero denominator
+174,18,Capture approval,Should Have,Implemented,"Store reviewer and time, reject self approval"
+175,18,Route exceptions,Should Have,Approved,Assign an owner and block unassigned cases
+176,18,Check currency,Must Have,Approved,Quarantine mismatches and accept matching ISO codes
+177,18,Prevent duplicates,Should Have,Implemented,Reject a second load of the same batch key
+178,18,Control retirement,Could Have,Implemented,Block new subscriptions while retaining servicing history
+179,18,Reconcile spend,Should Have,Implemented,Flag actual above plan and retain the signed difference
+180,18,Protect release,Must Have,Approved,Block promotion if any mandatory case fails
+181,19,Validate mandatory fields,Should Have,Approved,Reject blank identifiers and record the field name
+182,19,Match vendor identifiers,Should Have,Draft,Route unknown codes to review before publication
+183,19,Report adoption,Must Have,Approved,Divide total active by eligible and suppress a zero denominator
+184,19,Capture approval,Could Have,Implemented,"Store reviewer and time, reject self approval"
+185,19,Route exceptions,Must Have,Draft,Assign an owner and block unassigned cases
+186,19,Check currency,Must Have,Implemented,Quarantine mismatches and accept matching ISO codes
+187,19,Prevent duplicates,Could Have,Draft,Reject a second load of the same batch key
+188,19,Control retirement,Should Have,Implemented,Block new subscriptions while retaining servicing history
+189,19,Reconcile spend,Must Have,Approved,Flag actual above plan and retain the signed difference
+190,19,Protect release,Should Have,Implemented,Block promotion if any mandatory case fails
+191,20,Validate mandatory fields,Must Have,Approved,Reject blank identifiers and record the field name
+192,20,Match vendor identifiers,Should Have,Approved,Route unknown codes to review before publication
+193,20,Report adoption,Could Have,Approved,Divide total active by eligible and suppress a zero denominator
+194,20,Capture approval,Could Have,Approved,"Store reviewer and time, reject self approval"
+195,20,Route exceptions,Must Have,Implemented,Assign an owner and block unassigned cases
+196,20,Check currency,Should Have,Implemented,Quarantine mismatches and accept matching ISO codes
+197,20,Prevent duplicates,Should Have,Implemented,Reject a second load of the same batch key
+198,20,Control retirement,Could Have,Implemented,Block new subscriptions while retaining servicing history
+199,20,Reconcile spend,Must Have,Approved,Flag actual above plan and retain the signed difference
+200,20,Protect release,Could Have,Approved,Block promotion if any mandatory case fails

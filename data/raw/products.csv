@@ -1,0 +1,501 @@
+product_id,product_name,product_type,currency,risk_category,lifecycle_stage,reference_source,quality_status,feed_code,feed_currency
+1,Synthetic Investment Product 0001,Mutual Fund,USD,High,Maturity,Internal Master,Validated,INV00001,USD
+2,Synthetic Investment Product 0002,Mutual Fund,USD,High,Retirement,Internal Master,Validated,INV00002,USD
+3,Synthetic Investment Product 0003,ETF,INR,High,Launch,Simulated Vendor B,Validated,INV00003,INR
+4,Synthetic Investment Product 0004,Retirement Product,EUR,Low,Retirement,Simulated Vendor B,Validated,INV00004,EUR
+5,Synthetic Investment Product 0005,Mutual Fund,INR,High,Retirement,Simulated Vendor A,Validated,INV00005,INR
+6,Synthetic Investment Product 0006,ETF,GBP,Low,Launch,Simulated Vendor A,Validated,INV00006,GBP
+7,Synthetic Investment Product 0007,Closed-End Fund,GBP,Low,Retirement,Simulated Vendor B,Validated,INV00007,GBP
+8,Synthetic Investment Product 0008,Market-Linked Investment,USD,High,Maturity,Simulated Vendor B,Validated,INV00008,USD
+9,Synthetic Investment Product 0009,Closed-End Fund,INR,High,Launch,Internal Master,Validated,INV00009,INR
+10,Synthetic Investment Product 0010,Closed-End Fund,USD,Low,Launch,Simulated Vendor A,Validated,INV00010,USD
+11,Synthetic Investment Product 0011,Closed-End Fund,INR,Medium,Maturity,Internal Master,Validated,INV00011,INR
+12,Synthetic Investment Product 0012,Mutual Fund,INR,High,Growth,Internal Master,Validated,INV00012,INR
+13,Synthetic Investment Product 0013,Closed-End Fund,INR,High,Maturity,Internal Master,Validated,INV00013,INR
+14,Synthetic Investment Product 0014,Mutual Fund,GBP,Medium,Maturity,Internal Master,Validated,INV00014,GBP
+15,Synthetic Investment Product 0015,Retirement Product,GBP,Low,Retirement,Simulated Vendor A,Validated,INV00015,GBP
+16,Synthetic Investment Product 0016,Market-Linked Investment,INR,Medium,Growth,Internal Master,Validated,INV00016,INR
+17,Synthetic Investment Product 0017,Retirement Product,GBP,High,Retirement,Simulated Vendor B,Validated,INV00017,GBP
+18,Synthetic Investment Product 0018,ETF,INR,High,Retirement,Internal Master,Validated,INV00018,INR
+19,Synthetic Investment Product 0019,Mutual Fund,INR,High,Growth,Simulated Vendor B,Validated,INV00019,INR
+20,Synthetic Investment Product 0020,Mutual Fund,EUR,Medium,Retirement,Simulated Vendor B,Validated,INV00020,EUR
+21,Synthetic Investment Product 0021,Retirement Product,USD,High,Launch,Simulated Vendor B,Validated,INV00021,USD
+22,Synthetic Investment Product 0022,Closed-End Fund,GBP,Low,Maturity,Simulated Vendor A,Validated,INV00022,GBP
+23,Synthetic Investment Product 0023,Mutual Fund,GBP,High,Growth,Simulated Vendor B,Validated,INV00023,GBP
+24,Synthetic Investment Product 0024,Closed-End Fund,INR,Low,Maturity,Internal Master,Validated,INV00024,INR
+25,Synthetic Investment Product 0025,Retirement Product,USD,High,Maturity,Simulated Vendor A,Validated,INV00025,USD
+26,Synthetic Investment Product 0026,Closed-End Fund,GBP,Low,Launch,Internal Master,Validated,INV00026,GBP
+27,Synthetic Investment Product 0027,Mutual Fund,USD,High,Retirement,Internal Master,Review Required,INV00027,EUR
+28,Synthetic Investment Product 0028,Retirement Product,INR,Low,Retirement,Simulated Vendor B,Validated,INV00028,INR
+29,Synthetic Investment Product 0029,Retirement Product,EUR,Low,Growth,Simulated Vendor B,Validated,INV00029,EUR
+30,Synthetic Investment Product 0030,Closed-End Fund,EUR,High,Retirement,Internal Master,Validated,INV00030,EUR
+31,Synthetic Investment Product 0031,Mutual Fund,GBP,Low,Growth,Simulated Vendor B,Validated,INV00031,GBP
+32,Synthetic Investment Product 0032,Mutual Fund,USD,Low,Launch,Internal Master,Validated,INV00032,USD
+33,Synthetic Investment Product 0033,Mutual Fund,INR,Medium,Retirement,Internal Master,Validated,INV00033,INR
+34,Synthetic Investment Product 0034,Retirement Product,EUR,Low,Retirement,Simulated Vendor A,Validated,INV00034,EUR
+35,Synthetic Investment Product 0035,Mutual Fund,EUR,Medium,Retirement,Simulated Vendor A,Validated,INV00035,EUR
+36,Synthetic Investment Product 0036,Mutual Fund,USD,Low,Retirement,Simulated Vendor B,Validated,INV00036,USD
+37,Synthetic Investment Product 0037,Mutual Fund,INR,Low,Growth,Simulated Vendor B,Validated,INV00037,INR
+38,Synthetic Investment Product 0038,Market-Linked Investment,INR,Medium,Retirement,Internal Master,Validated,INV00038,INR
+39,Synthetic Investment Product 0039,Mutual Fund,EUR,High,Launch,Internal Master,Validated,INV00039,EUR
+40,Synthetic Investment Product 0040,Retirement Product,USD,Low,Growth,Internal Master,Validated,INV00040,USD
+41,Synthetic Investment Product 0041,Market-Linked Investment,INR,Medium,Launch,Internal Master,Validated,INV00041,INR
+42,Synthetic Investment Product 0042,Market-Linked Investment,GBP,Medium,Maturity,Simulated Vendor A,Validated,INV00042,GBP
+43,Synthetic Investment Product 0043,Retirement Product,EUR,Low,Growth,Simulated Vendor A,Validated,INV00043,EUR
+44,Synthetic Investment Product 0044,Mutual Fund,USD,High,Maturity,Internal Master,Validated,INV00044,USD
+45,Synthetic Investment Product 0045,Market-Linked Investment,INR,Low,Launch,Internal Master,Validated,INV00045,INR
+46,Synthetic Investment Product 0046,Mutual Fund,INR,Medium,Launch,Simulated Vendor B,Validated,INV00046,INR
+47,Synthetic Investment Product 0047,Retirement Product,USD,High,Launch,Simulated Vendor A,Validated,INV00047,USD
+48,Synthetic Investment Product 0048,Retirement Product,GBP,Medium,Growth,Simulated Vendor B,Validated,INV00048,GBP
+49,Synthetic Investment Product 0049,ETF,GBP,Medium,Growth,Simulated Vendor B,Validated,INV00049,GBP
+50,Synthetic Investment Product 0050,Market-Linked Investment,GBP,Low,Launch,Simulated Vendor A,Validated,INV00050,GBP
+51,Synthetic Investment Product 0051,Retirement Product,USD,Low,Growth,Simulated Vendor B,Validated,INV00051,USD
+52,Synthetic Investment Product 0052,Closed-End Fund,USD,Low,Maturity,Simulated Vendor A,Validated,INV00052,USD
+53,Synthetic Investment Product 0053,Retirement Product,GBP,High,Launch,Simulated Vendor B,Validated,INV00053,GBP
+54,Synthetic Investment Product 0054,Closed-End Fund,USD,Low,Maturity,Internal Master,Validated,INV00054,USD
+55,Synthetic Investment Product 0055,Retirement Product,INR,Medium,Maturity,Simulated Vendor B,Validated,INV00055,INR
+56,Synthetic Investment Product 0056,Closed-End Fund,INR,High,Maturity,Simulated Vendor B,Validated,INV00056,INR
+57,Synthetic Investment Product 0057,Mutual Fund,USD,High,Retirement,Simulated Vendor A,Validated,INV00057,USD
+58,Synthetic Investment Product 0058,Closed-End Fund,INR,High,Maturity,Internal Master,Validated,INV00058,INR
+59,Synthetic Investment Product 0059,Retirement Product,EUR,High,Launch,Internal Master,Validated,INV00059,EUR
+60,Synthetic Investment Product 0060,ETF,USD,Medium,Growth,Simulated Vendor A,Validated,INV00060,USD
+61,Synthetic Investment Product 0061,Closed-End Fund,GBP,Low,Maturity,Internal Master,Validated,INV00061,GBP
+62,Synthetic Investment Product 0062,Mutual Fund,GBP,High,Retirement,Simulated Vendor B,Validated,INV00062,GBP
+63,Synthetic Investment Product 0063,ETF,INR,Low,Retirement,Internal Master,Validated,INV00063,INR
+64,Synthetic Investment Product 0064,Closed-End Fund,EUR,High,Growth,Simulated Vendor A,Validated,INV00064,EUR
+65,Synthetic Investment Product 0065,Mutual Fund,EUR,Low,Retirement,Internal Master,Validated,INV00065,EUR
+66,Synthetic Investment Product 0066,Market-Linked Investment,GBP,Medium,Growth,Internal Master,Validated,INV00066,GBP
+67,Synthetic Investment Product 0067,ETF,EUR,Medium,Maturity,Internal Master,Review Required,INV00067,USD
+68,Synthetic Investment Product 0068,Closed-End Fund,GBP,High,Retirement,Simulated Vendor B,Review Required,INV00068,USD
+69,Synthetic Investment Product 0069,Retirement Product,GBP,Low,Launch,Simulated Vendor A,Validated,INV00069,GBP
+70,Synthetic Investment Product 0070,Closed-End Fund,USD,Low,Retirement,Simulated Vendor A,Validated,INV00070,USD
+71,Synthetic Investment Product 0071,Closed-End Fund,EUR,High,Launch,Simulated Vendor A,Validated,INV00071,EUR
+72,Synthetic Investment Product 0072,ETF,GBP,Low,Retirement,Internal Master,Validated,INV00072,GBP
+73,Synthetic Investment Product 0073,Retirement Product,INR,Medium,Retirement,Internal Master,Review Required,INV00073,USD
+74,Synthetic Investment Product 0074,Closed-End Fund,GBP,High,Launch,Simulated Vendor B,Validated,INV00074,GBP
+75,Synthetic Investment Product 0075,Retirement Product,GBP,High,Retirement,Simulated Vendor A,Validated,INV00075,GBP
+76,Synthetic Investment Product 0076,Closed-End Fund,INR,Low,Retirement,Simulated Vendor B,Review Required,INV00076,USD
+77,Synthetic Investment Product 0077,ETF,GBP,Medium,Launch,Simulated Vendor A,Validated,INV00077,GBP
+78,Synthetic Investment Product 0078,Market-Linked Investment,GBP,Medium,Retirement,Simulated Vendor A,Validated,INV00078,GBP
+79,Synthetic Investment Product 0079,Retirement Product,EUR,High,Growth,Simulated Vendor B,Validated,INV00079,EUR
+80,Synthetic Investment Product 0080,Retirement Product,GBP,Low,Growth,Simulated Vendor B,Validated,INV00080,GBP
+81,Synthetic Investment Product 0081,ETF,INR,Low,Launch,Internal Master,Review Required,INV00081,USD
+82,Synthetic Investment Product 0082,Retirement Product,USD,Medium,Retirement,Simulated Vendor B,Validated,INV00082,USD
+83,Synthetic Investment Product 0083,Market-Linked Investment,EUR,Medium,Growth,Internal Master,Validated,INV00083,EUR
+84,Synthetic Investment Product 0084,Mutual Fund,USD,Medium,Growth,Internal Master,Validated,INV00084,USD
+85,Synthetic Investment Product 0085,Retirement Product,EUR,Low,Growth,Internal Master,Validated,INV00085,EUR
+86,Synthetic Investment Product 0086,Market-Linked Investment,GBP,Medium,Retirement,Simulated Vendor B,Validated,INV00086,GBP
+87,Synthetic Investment Product 0087,ETF,EUR,Medium,Maturity,Internal Master,Validated,INV00087,EUR
+88,Synthetic Investment Product 0088,Closed-End Fund,EUR,High,Growth,Simulated Vendor A,Validated,INV00088,EUR
+89,Synthetic Investment Product 0089,Closed-End Fund,INR,Medium,Maturity,Simulated Vendor A,Validated,INV00089,INR
+90,Synthetic Investment Product 0090,Mutual Fund,INR,Low,Growth,Simulated Vendor A,Validated,INV00090,INR
+91,Synthetic Investment Product 0091,ETF,USD,Medium,Retirement,Simulated Vendor A,Validated,INV00091,USD
+92,Synthetic Investment Product 0092,Market-Linked Investment,USD,Low,Retirement,Simulated Vendor A,Validated,INV00092,USD
+93,Synthetic Investment Product 0093,Retirement Product,USD,High,Retirement,Simulated Vendor A,Validated,INV00093,USD
+94,Synthetic Investment Product 0094,Closed-End Fund,GBP,Medium,Retirement,Simulated Vendor B,Validated,INV00094,GBP
+95,Synthetic Investment Product 0095,Retirement Product,INR,Medium,Growth,Simulated Vendor A,Validated,INV00095,INR
+96,Synthetic Investment Product 0096,Mutual Fund,EUR,Medium,Retirement,Simulated Vendor B,Validated,INV00096,EUR
+97,Synthetic Investment Product 0097,Market-Linked Investment,INR,High,Launch,Simulated Vendor A,Validated,INV00097,INR
+98,Synthetic Investment Product 0098,Mutual Fund,USD,High,Retirement,Internal Master,Validated,INV00098,USD
+99,Synthetic Investment Product 0099,ETF,USD,Medium,Retirement,Simulated Vendor A,Validated,INV00099,USD
+100,Synthetic Investment Product 0100,Closed-End Fund,GBP,Medium,Maturity,Simulated Vendor A,Validated,INV00100,GBP
+101,Synthetic Investment Product 0101,Mutual Fund,EUR,Low,Launch,Simulated Vendor A,Validated,INV00101,EUR
+102,Synthetic Investment Product 0102,Mutual Fund,USD,Low,Growth,Internal Master,Validated,INV00102,USD
+103,Synthetic Investment Product 0103,Retirement Product,INR,Low,Growth,Simulated Vendor A,Validated,INV00103,INR
+104,Synthetic Investment Product 0104,Retirement Product,INR,Medium,Maturity,Simulated Vendor A,Validated,INV00104,INR
+105,Synthetic Investment Product 0105,Retirement Product,USD,Low,Maturity,Internal Master,Validated,INV00105,USD
+106,Synthetic Investment Product 0106,Closed-End Fund,EUR,Medium,Growth,Internal Master,Validated,INV00106,EUR
+107,Synthetic Investment Product 0107,ETF,USD,High,Maturity,Simulated Vendor B,Validated,INV00107,USD
+108,Synthetic Investment Product 0108,Mutual Fund,USD,Medium,Retirement,Simulated Vendor B,Validated,INV00108,USD
+109,Synthetic Investment Product 0109,Retirement Product,GBP,Low,Retirement,Simulated Vendor A,Validated,INV00109,GBP
+110,Synthetic Investment Product 0110,Closed-End Fund,EUR,High,Growth,Simulated Vendor A,Validated,INV00110,EUR
+111,Synthetic Investment Product 0111,Retirement Product,GBP,High,Retirement,Simulated Vendor A,Validated,INV00111,GBP
+112,Synthetic Investment Product 0112,Retirement Product,GBP,Medium,Growth,Internal Master,Validated,INV00112,GBP
+113,Synthetic Investment Product 0113,Market-Linked Investment,INR,Medium,Retirement,Simulated Vendor A,Validated,INV00113,INR
+114,Synthetic Investment Product 0114,Closed-End Fund,INR,Medium,Growth,Simulated Vendor A,Validated,INV00114,INR
+115,Synthetic Investment Product 0115,Closed-End Fund,GBP,High,Maturity,Simulated Vendor B,Validated,INV00115,GBP
+116,Synthetic Investment Product 0116,ETF,USD,Low,Retirement,Simulated Vendor A,Validated,INV00116,USD
+117,Synthetic Investment Product 0117,ETF,EUR,High,Retirement,Simulated Vendor A,Validated,INV00117,EUR
+118,Synthetic Investment Product 0118,Mutual Fund,GBP,Low,Retirement,Simulated Vendor B,Validated,INV00118,GBP
+119,Synthetic Investment Product 0119,Retirement Product,GBP,Medium,Maturity,Simulated Vendor A,Review Required,INV00119,USD
+120,Synthetic Investment Product 0120,Retirement Product,GBP,Medium,Retirement,Simulated Vendor A,Validated,INV00120,GBP
+121,Synthetic Investment Product 0121,ETF,USD,High,Growth,Simulated Vendor A,Validated,INV00121,USD
+122,Synthetic Investment Product 0122,Retirement Product,INR,Low,Growth,Simulated Vendor B,Validated,INV00122,INR
+123,Synthetic Investment Product 0123,Retirement Product,GBP,Low,Growth,Simulated Vendor A,Validated,INV00123,GBP
+124,Synthetic Investment Product 0124,ETF,GBP,Low,Growth,Simulated Vendor A,Validated,INV00124,GBP
+125,Synthetic Investment Product 0125,Mutual Fund,GBP,High,Growth,Simulated Vendor B,Validated,INV00125,GBP
+126,Synthetic Investment Product 0126,Market-Linked Investment,USD,Low,Maturity,Simulated Vendor A,Validated,INV00126,USD
+127,Synthetic Investment Product 0127,Closed-End Fund,INR,Low,Maturity,Simulated Vendor A,Validated,INV00127,INR
+128,Synthetic Investment Product 0128,Mutual Fund,EUR,Medium,Launch,Simulated Vendor B,Validated,INV00128,EUR
+129,Synthetic Investment Product 0129,Mutual Fund,INR,Low,Maturity,Internal Master,Review Required,INV00129,USD
+130,Synthetic Investment Product 0130,Mutual Fund,EUR,High,Growth,Simulated Vendor B,Validated,INV00130,EUR
+131,Synthetic Investment Product 0131,Market-Linked Investment,GBP,High,Retirement,Simulated Vendor A,Validated,INV00131,GBP
+132,Synthetic Investment Product 0132,Mutual Fund,USD,Low,Growth,Simulated Vendor A,Validated,INV00132,USD
+133,Synthetic Investment Product 0133,ETF,INR,Low,Launch,Internal Master,Validated,INV00133,INR
+134,Synthetic Investment Product 0134,Market-Linked Investment,EUR,Medium,Launch,Internal Master,Validated,INV00134,EUR
+135,Synthetic Investment Product 0135,Closed-End Fund,EUR,Low,Growth,Simulated Vendor A,Validated,INV00135,EUR
+136,Synthetic Investment Product 0136,Retirement Product,INR,Medium,Launch,Simulated Vendor B,Validated,INV00136,INR
+137,Synthetic Investment Product 0137,ETF,GBP,Low,Launch,Internal Master,Validated,INV00137,GBP
+138,Synthetic Investment Product 0138,Closed-End Fund,GBP,Medium,Launch,Simulated Vendor A,Validated,INV00138,GBP
+139,Synthetic Investment Product 0139,Market-Linked Investment,GBP,High,Retirement,Simulated Vendor A,Validated,INV00139,GBP
+140,Synthetic Investment Product 0140,Mutual Fund,EUR,High,Maturity,Simulated Vendor B,Validated,INV00140,EUR
+141,Synthetic Investment Product 0141,Mutual Fund,INR,High,Launch,Simulated Vendor B,Validated,INV00141,INR
+142,Synthetic Investment Product 0142,Retirement Product,USD,Low,Retirement,Simulated Vendor B,Validated,INV00142,USD
+143,Synthetic Investment Product 0143,Closed-End Fund,INR,High,Retirement,Simulated Vendor B,Validated,INV00143,INR
+144,Synthetic Investment Product 0144,Mutual Fund,EUR,Medium,Retirement,Simulated Vendor A,Validated,INV00144,EUR
+145,Synthetic Investment Product 0145,Mutual Fund,INR,Medium,Retirement,Simulated Vendor B,Validated,INV00145,INR
+146,Synthetic Investment Product 0146,Market-Linked Investment,USD,Medium,Launch,Simulated Vendor A,Validated,INV00146,USD
+147,Synthetic Investment Product 0147,Mutual Fund,EUR,High,Launch,Simulated Vendor B,Validated,INV00147,EUR
+148,Synthetic Investment Product 0148,Market-Linked Investment,EUR,Low,Growth,Simulated Vendor B,Validated,INV00148,EUR
+149,Synthetic Investment Product 0149,Market-Linked Investment,EUR,Low,Growth,Simulated Vendor A,Validated,INV00149,EUR
+150,Synthetic Investment Product 0150,Closed-End Fund,EUR,High,Retirement,Internal Master,Validated,INV00150,EUR
+151,Synthetic Investment Product 0151,Retirement Product,INR,High,Growth,Simulated Vendor A,Validated,INV00151,INR
+152,Synthetic Investment Product 0152,Retirement Product,EUR,Low,Growth,Internal Master,Validated,INV00152,EUR
+153,Synthetic Investment Product 0153,Mutual Fund,INR,Medium,Maturity,Simulated Vendor B,Validated,INV00153,INR
+154,Synthetic Investment Product 0154,Market-Linked Investment,EUR,Medium,Growth,Simulated Vendor A,Validated,INV00154,EUR
+155,Synthetic Investment Product 0155,Market-Linked Investment,INR,High,Growth,Internal Master,Validated,INV00155,INR
+156,Synthetic Investment Product 0156,Market-Linked Investment,GBP,High,Maturity,Internal Master,Validated,INV00156,GBP
+157,Synthetic Investment Product 0157,Closed-End Fund,EUR,Low,Retirement,Simulated Vendor B,Validated,INV00157,EUR
+158,Synthetic Investment Product 0158,Closed-End Fund,EUR,Medium,Maturity,Internal Master,Review Required,INV00158,USD
+159,Synthetic Investment Product 0159,ETF,EUR,Low,Retirement,Internal Master,Validated,INV00159,EUR
+160,Synthetic Investment Product 0160,Market-Linked Investment,EUR,Medium,Growth,Simulated Vendor A,Review Required,INV00160,USD
+161,Synthetic Investment Product 0161,ETF,GBP,Low,Retirement,Internal Master,Validated,INV00161,GBP
+162,Synthetic Investment Product 0162,Market-Linked Investment,USD,High,Growth,Simulated Vendor A,Validated,INV00162,USD
+163,Synthetic Investment Product 0163,ETF,USD,Medium,Maturity,Simulated Vendor A,Validated,INV00163,USD
+164,Synthetic Investment Product 0164,Market-Linked Investment,USD,Medium,Retirement,Simulated Vendor A,Validated,INV00164,USD
+165,Synthetic Investment Product 0165,Market-Linked Investment,USD,High,Launch,Internal Master,Validated,INV00165,USD
+166,Synthetic Investment Product 0166,Closed-End Fund,INR,High,Launch,Simulated Vendor A,Review Required,INV00166,USD
+167,Synthetic Investment Product 0167,Mutual Fund,EUR,Low,Maturity,Internal Master,Validated,INV00167,EUR
+168,Synthetic Investment Product 0168,Mutual Fund,GBP,Medium,Maturity,Simulated Vendor A,Validated,INV00168,GBP
+169,Synthetic Investment Product 0169,Retirement Product,EUR,High,Growth,Internal Master,Validated,INV00169,EUR
+170,Synthetic Investment Product 0170,Retirement Product,EUR,High,Growth,Simulated Vendor A,Validated,INV00170,EUR
+171,Synthetic Investment Product 0171,ETF,INR,Medium,Maturity,Simulated Vendor A,Validated,INV00171,INR
+172,Synthetic Investment Product 0172,Mutual Fund,EUR,Medium,Growth,Internal Master,Validated,INV00172,EUR
+173,Synthetic Investment Product 0173,Closed-End Fund,GBP,High,Retirement,Simulated Vendor B,Validated,INV00173,GBP
+174,Synthetic Investment Product 0174,Closed-End Fund,INR,Medium,Retirement,Internal Master,Validated,INV00174,INR
+175,Synthetic Investment Product 0175,Retirement Product,GBP,High,Maturity,Simulated Vendor B,Validated,INV00175,GBP
+176,Synthetic Investment Product 0176,Market-Linked Investment,GBP,Low,Launch,Simulated Vendor B,Validated,INV00176,GBP
+177,Synthetic Investment Product 0177,Closed-End Fund,INR,High,Maturity,Internal Master,Validated,INV00177,INR
+178,Synthetic Investment Product 0178,Retirement Product,GBP,High,Growth,Simulated Vendor B,Validated,INV00178,GBP
+179,Synthetic Investment Product 0179,Mutual Fund,GBP,Medium,Launch,Simulated Vendor B,Validated,INV00179,GBP
+180,Synthetic Investment Product 0180,ETF,USD,Medium,Maturity,Simulated Vendor B,Validated,INV00180,USD
+181,Synthetic Investment Product 0181,ETF,INR,High,Maturity,Simulated Vendor B,Validated,INV00181,INR
+182,Synthetic Investment Product 0182,Closed-End Fund,INR,Medium,Retirement,Simulated Vendor A,Validated,INV00182,INR
+183,Synthetic Investment Product 0183,Closed-End Fund,USD,Medium,Launch,Internal Master,Validated,INV00183,USD
+184,Synthetic Investment Product 0184,ETF,EUR,High,Maturity,Internal Master,Validated,INV00184,EUR
+185,Synthetic Investment Product 0185,Mutual Fund,GBP,High,Launch,Simulated Vendor A,Validated,INV00185,GBP
+186,Synthetic Investment Product 0186,Closed-End Fund,EUR,High,Maturity,Internal Master,Validated,INV00186,EUR
+187,Synthetic Investment Product 0187,Market-Linked Investment,USD,High,Maturity,Simulated Vendor B,Validated,INV00187,USD
+188,Synthetic Investment Product 0188,Mutual Fund,EUR,High,Maturity,Simulated Vendor B,Validated,INV00188,EUR
+189,Synthetic Investment Product 0189,ETF,USD,Low,Maturity,Simulated Vendor A,Validated,INV00189,USD
+190,Synthetic Investment Product 0190,ETF,INR,Medium,Retirement,Simulated Vendor A,Validated,INV00190,INR
+191,Synthetic Investment Product 0191,Retirement Product,EUR,High,Growth,Simulated Vendor A,Validated,INV00191,EUR
+192,Synthetic Investment Product 0192,Market-Linked Investment,EUR,Medium,Launch,Simulated Vendor B,Validated,INV00192,EUR
+193,Synthetic Investment Product 0193,Market-Linked Investment,EUR,Low,Maturity,Internal Master,Review Required,INV00193,USD
+194,Synthetic Investment Product 0194,Closed-End Fund,GBP,Low,Retirement,Simulated Vendor A,Validated,INV00194,GBP
+195,Synthetic Investment Product 0195,Mutual Fund,EUR,Low,Growth,Simulated Vendor B,Validated,INV00195,EUR
+196,Synthetic Investment Product 0196,Mutual Fund,USD,Medium,Growth,Internal Master,Validated,INV00196,USD
+197,Synthetic Investment Product 0197,ETF,USD,High,Growth,Simulated Vendor B,Validated,INV00197,USD
+198,Synthetic Investment Product 0198,ETF,GBP,Low,Launch,Simulated Vendor A,Validated,INV00198,GBP
+199,Synthetic Investment Product 0199,ETF,INR,High,Maturity,Internal Master,Validated,INV00199,INR
+200,Synthetic Investment Product 0200,Mutual Fund,INR,Low,Maturity,Internal Master,Validated,INV00200,INR
+201,Synthetic Investment Product 0201,Mutual Fund,INR,Medium,Launch,Internal Master,Validated,INV00201,INR
+202,Synthetic Investment Product 0202,Retirement Product,USD,High,Launch,Simulated Vendor A,Validated,INV00202,USD
+203,Synthetic Investment Product 0203,Closed-End Fund,USD,Medium,Growth,Simulated Vendor B,Validated,INV00203,USD
+204,Synthetic Investment Product 0204,Retirement Product,GBP,Medium,Launch,Internal Master,Review Required,INV00204,USD
+205,Synthetic Investment Product 0205,Market-Linked Investment,EUR,High,Launch,Simulated Vendor A,Validated,INV00205,EUR
+206,Synthetic Investment Product 0206,Market-Linked Investment,USD,Low,Maturity,Simulated Vendor B,Validated,INV00206,USD
+207,Synthetic Investment Product 0207,ETF,GBP,High,Maturity,Simulated Vendor A,Review Required,INV00207,USD
+208,Synthetic Investment Product 0208,Retirement Product,GBP,Medium,Retirement,Internal Master,Validated,INV00208,GBP
+209,Synthetic Investment Product 0209,Mutual Fund,INR,Medium,Retirement,Internal Master,Validated,INV00209,INR
+210,Synthetic Investment Product 0210,Market-Linked Investment,EUR,Medium,Launch,Simulated Vendor A,Validated,INV00210,EUR
+211,Synthetic Investment Product 0211,Closed-End Fund,GBP,Low,Retirement,Internal Master,Validated,INV00211,GBP
+212,Synthetic Investment Product 0212,Mutual Fund,USD,Medium,Launch,Simulated Vendor B,Validated,INV00212,USD
+213,Synthetic Investment Product 0213,ETF,USD,High,Maturity,Simulated Vendor B,Validated,INV00213,USD
+214,Synthetic Investment Product 0214,Closed-End Fund,EUR,High,Launch,Simulated Vendor A,Validated,INV00214,EUR
+215,Synthetic Investment Product 0215,Closed-End Fund,USD,High,Growth,Internal Master,Validated,INV00215,USD
+216,Synthetic Investment Product 0216,ETF,USD,Medium,Maturity,Internal Master,Validated,INV00216,USD
+217,Synthetic Investment Product 0217,Retirement Product,INR,Medium,Launch,Simulated Vendor B,Validated,INV00217,INR
+218,Synthetic Investment Product 0218,Closed-End Fund,USD,Low,Maturity,Simulated Vendor B,Validated,INV00218,USD
+219,Synthetic Investment Product 0219,Closed-End Fund,GBP,Low,Growth,Internal Master,Validated,INV00219,GBP
+220,Synthetic Investment Product 0220,Market-Linked Investment,USD,Low,Launch,Internal Master,Validated,INV00220,USD
+221,Synthetic Investment Product 0221,ETF,EUR,Medium,Retirement,Simulated Vendor A,Validated,INV00221,EUR
+222,Synthetic Investment Product 0222,Closed-End Fund,GBP,High,Launch,Internal Master,Validated,INV00222,GBP
+223,Synthetic Investment Product 0223,Retirement Product,USD,High,Launch,Simulated Vendor A,Validated,INV00223,USD
+224,Synthetic Investment Product 0224,Market-Linked Investment,EUR,High,Retirement,Simulated Vendor A,Validated,INV00224,EUR
+225,Synthetic Investment Product 0225,Retirement Product,USD,Medium,Retirement,Internal Master,Validated,INV00225,USD
+226,Synthetic Investment Product 0226,Retirement Product,EUR,High,Maturity,Internal Master,Validated,INV00226,EUR
+227,Synthetic Investment Product 0227,Retirement Product,USD,Low,Growth,Simulated Vendor A,Review Required,INV00227,EUR
+228,Synthetic Investment Product 0228,ETF,GBP,Medium,Maturity,Internal Master,Validated,INV00228,GBP
+229,Synthetic Investment Product 0229,Market-Linked Investment,INR,Low,Retirement,Simulated Vendor B,Validated,INV00229,INR
+230,Synthetic Investment Product 0230,Retirement Product,GBP,Low,Retirement,Simulated Vendor B,Validated,INV00230,GBP
+231,Synthetic Investment Product 0231,Mutual Fund,EUR,Low,Maturity,Simulated Vendor B,Validated,INV00231,EUR
+232,Synthetic Investment Product 0232,Market-Linked Investment,EUR,Medium,Launch,Simulated Vendor A,Validated,INV00232,EUR
+233,Synthetic Investment Product 0233,Closed-End Fund,INR,High,Retirement,Simulated Vendor B,Validated,INV00233,INR
+234,Synthetic Investment Product 0234,Mutual Fund,EUR,Low,Growth,Simulated Vendor A,Validated,INV00234,EUR
+235,Synthetic Investment Product 0235,Retirement Product,USD,Medium,Maturity,Simulated Vendor B,Validated,INV00235,USD
+236,Synthetic Investment Product 0236,Closed-End Fund,INR,Low,Launch,Simulated Vendor B,Validated,INV00236,INR
+237,Synthetic Investment Product 0237,Closed-End Fund,GBP,High,Growth,Internal Master,Validated,INV00237,GBP
+238,Synthetic Investment Product 0238,Closed-End Fund,INR,Low,Growth,Simulated Vendor B,Validated,INV00238,INR
+239,Synthetic Investment Product 0239,Market-Linked Investment,EUR,High,Retirement,Simulated Vendor B,Validated,INV00239,EUR
+240,Synthetic Investment Product 0240,Retirement Product,GBP,High,Maturity,Internal Master,Validated,INV00240,GBP
+241,Synthetic Investment Product 0241,Market-Linked Investment,EUR,High,Maturity,Simulated Vendor A,Validated,INV00241,EUR
+242,Synthetic Investment Product 0242,Closed-End Fund,USD,Medium,Retirement,Simulated Vendor A,Validated,INV00242,USD
+243,Synthetic Investment Product 0243,Closed-End Fund,GBP,Low,Launch,Simulated Vendor B,Validated,INV00243,GBP
+244,Synthetic Investment Product 0244,Market-Linked Investment,EUR,High,Launch,Simulated Vendor A,Validated,INV00244,EUR
+245,Synthetic Investment Product 0245,Retirement Product,INR,Medium,Retirement,Simulated Vendor B,Validated,INV00245,INR
+246,Synthetic Investment Product 0246,Mutual Fund,EUR,Low,Maturity,Simulated Vendor B,Validated,INV00246,EUR
+247,Synthetic Investment Product 0247,ETF,USD,Low,Retirement,Simulated Vendor A,Validated,INV00247,USD
+248,Synthetic Investment Product 0248,Retirement Product,INR,Medium,Maturity,Simulated Vendor A,Validated,INV00248,INR
+249,Synthetic Investment Product 0249,Closed-End Fund,USD,High,Maturity,Internal Master,Validated,INV00249,USD
+250,Synthetic Investment Product 0250,Retirement Product,EUR,Medium,Maturity,Simulated Vendor B,Validated,INV00250,EUR
+251,Synthetic Investment Product 0251,Retirement Product,INR,Medium,Launch,Simulated Vendor B,Validated,INV00251,INR
+252,Synthetic Investment Product 0252,Closed-End Fund,GBP,High,Retirement,Internal Master,Validated,INV00252,GBP
+253,Synthetic Investment Product 0253,Mutual Fund,GBP,High,Retirement,Simulated Vendor B,Validated,INV00253,GBP
+254,Synthetic Investment Product 0254,ETF,USD,High,Retirement,Simulated Vendor B,Validated,INV00254,USD
+255,Synthetic Investment Product 0255,Closed-End Fund,GBP,Low,Growth,Simulated Vendor A,Review Required,INV00255,USD
+256,Synthetic Investment Product 0256,Market-Linked Investment,INR,Low,Growth,Internal Master,Validated,INV00256,INR
+257,Synthetic Investment Product 0257,Mutual Fund,USD,High,Maturity,Simulated Vendor B,Validated,INV00257,USD
+258,Synthetic Investment Product 0258,Market-Linked Investment,INR,Low,Growth,Simulated Vendor B,Validated,INV00258,INR
+259,Synthetic Investment Product 0259,ETF,EUR,Low,Retirement,Simulated Vendor A,Validated,INV00259,EUR
+260,Synthetic Investment Product 0260,ETF,EUR,High,Maturity,Simulated Vendor B,Validated,INV00260,EUR
+261,Synthetic Investment Product 0261,ETF,INR,Medium,Retirement,Internal Master,Validated,INV00261,INR
+262,Synthetic Investment Product 0262,Retirement Product,EUR,Medium,Maturity,Simulated Vendor A,Validated,INV00262,EUR
+263,Synthetic Investment Product 0263,Market-Linked Investment,INR,Low,Growth,Simulated Vendor A,Validated,INV00263,INR
+264,Synthetic Investment Product 0264,Market-Linked Investment,GBP,High,Launch,Simulated Vendor B,Validated,INV00264,GBP
+265,Synthetic Investment Product 0265,Mutual Fund,GBP,Low,Growth,Simulated Vendor A,Validated,INV00265,GBP
+266,Synthetic Investment Product 0266,Retirement Product,INR,Medium,Launch,Internal Master,Validated,INV00266,INR
+267,Synthetic Investment Product 0267,Closed-End Fund,USD,Medium,Launch,Simulated Vendor A,Validated,INV00267,USD
+268,Synthetic Investment Product 0268,ETF,EUR,Low,Maturity,Internal Master,Validated,INV00268,EUR
+269,Synthetic Investment Product 0269,Mutual Fund,GBP,Low,Growth,Internal Master,Validated,INV00269,GBP
+270,Synthetic Investment Product 0270,Market-Linked Investment,INR,High,Retirement,Simulated Vendor A,Validated,INV00270,INR
+271,Synthetic Investment Product 0271,Mutual Fund,USD,Medium,Growth,Internal Master,Validated,INV00271,USD
+272,Synthetic Investment Product 0272,Retirement Product,EUR,Low,Maturity,Internal Master,Validated,INV00272,EUR
+273,Synthetic Investment Product 0273,Mutual Fund,INR,Medium,Retirement,Internal Master,Validated,INV00273,INR
+274,Synthetic Investment Product 0274,Market-Linked Investment,USD,High,Growth,Simulated Vendor B,Validated,INV00274,USD
+275,Synthetic Investment Product 0275,Market-Linked Investment,USD,High,Maturity,Internal Master,Validated,INV00275,USD
+276,Synthetic Investment Product 0276,ETF,USD,High,Maturity,Internal Master,Review Required,INV00276,EUR
+277,Synthetic Investment Product 0277,Retirement Product,USD,Medium,Retirement,Internal Master,Validated,INV00277,USD
+278,Synthetic Investment Product 0278,Closed-End Fund,GBP,High,Launch,Simulated Vendor A,Validated,INV00278,GBP
+279,Synthetic Investment Product 0279,Closed-End Fund,INR,High,Launch,Simulated Vendor B,Validated,INV00279,INR
+280,Synthetic Investment Product 0280,Closed-End Fund,INR,Low,Maturity,Simulated Vendor B,Validated,INV00280,INR
+281,Synthetic Investment Product 0281,ETF,EUR,High,Retirement,Simulated Vendor B,Validated,INV00281,EUR
+282,Synthetic Investment Product 0282,ETF,USD,High,Retirement,Internal Master,Validated,INV00282,USD
+283,Synthetic Investment Product 0283,Mutual Fund,INR,Low,Maturity,Simulated Vendor A,Validated,INV00283,INR
+284,Synthetic Investment Product 0284,Retirement Product,EUR,Medium,Launch,Simulated Vendor B,Validated,INV00284,EUR
+285,Synthetic Investment Product 0285,Closed-End Fund,USD,High,Maturity,Simulated Vendor A,Validated,INV00285,USD
+286,Synthetic Investment Product 0286,Closed-End Fund,EUR,Medium,Retirement,Simulated Vendor A,Validated,INV00286,EUR
+287,Synthetic Investment Product 0287,ETF,EUR,High,Retirement,Simulated Vendor A,Validated,INV00287,EUR
+288,Synthetic Investment Product 0288,Retirement Product,GBP,Low,Retirement,Internal Master,Validated,INV00288,GBP
+289,Synthetic Investment Product 0289,ETF,GBP,Medium,Launch,Internal Master,Validated,INV00289,GBP
+290,Synthetic Investment Product 0290,Closed-End Fund,GBP,Medium,Retirement,Internal Master,Validated,INV00290,GBP
+291,Synthetic Investment Product 0291,Closed-End Fund,EUR,Low,Maturity,Simulated Vendor B,Review Required,INV00291,USD
+292,Synthetic Investment Product 0292,Closed-End Fund,USD,Low,Retirement,Simulated Vendor A,Validated,INV00292,USD
+293,Synthetic Investment Product 0293,ETF,USD,Low,Retirement,Internal Master,Validated,INV00293,USD
+294,Synthetic Investment Product 0294,ETF,GBP,Medium,Retirement,Simulated Vendor B,Validated,INV00294,GBP
+295,Synthetic Investment Product 0295,ETF,EUR,Medium,Maturity,Simulated Vendor A,Validated,INV00295,EUR
+296,Synthetic Investment Product 0296,Retirement Product,INR,High,Maturity,Simulated Vendor A,Validated,INV00296,INR
+297,Synthetic Investment Product 0297,Closed-End Fund,INR,Low,Launch,Simulated Vendor B,Validated,INV00297,INR
+298,Synthetic Investment Product 0298,Retirement Product,EUR,High,Launch,Simulated Vendor A,Validated,INV00298,EUR
+299,Synthetic Investment Product 0299,Market-Linked Investment,INR,High,Maturity,Simulated Vendor B,Validated,INV00299,INR
+300,Synthetic Investment Product 0300,Market-Linked Investment,INR,Low,Growth,Internal Master,Validated,INV00300,INR
+301,Synthetic Investment Product 0301,Market-Linked Investment,USD,High,Maturity,Simulated Vendor B,Validated,INV00301,USD
+302,Synthetic Investment Product 0302,Mutual Fund,GBP,Medium,Growth,Simulated Vendor B,Validated,INV00302,GBP
+303,Synthetic Investment Product 0303,ETF,GBP,High,Growth,Internal Master,Review Required,INV00303,USD
+304,Synthetic Investment Product 0304,ETF,INR,Medium,Launch,Simulated Vendor A,Validated,INV00304,INR
+305,Synthetic Investment Product 0305,Closed-End Fund,EUR,High,Growth,Simulated Vendor B,Validated,INV00305,EUR
+306,Synthetic Investment Product 0306,Mutual Fund,GBP,Medium,Retirement,Simulated Vendor B,Validated,INV00306,GBP
+307,Synthetic Investment Product 0307,Market-Linked Investment,USD,Low,Maturity,Simulated Vendor B,Validated,INV00307,USD
+308,Synthetic Investment Product 0308,Market-Linked Investment,GBP,Low,Growth,Internal Master,Validated,INV00308,GBP
+309,Synthetic Investment Product 0309,Mutual Fund,USD,High,Growth,Simulated Vendor A,Validated,INV00309,USD
+310,Synthetic Investment Product 0310,Closed-End Fund,INR,Medium,Maturity,Internal Master,Validated,INV00310,INR
+311,Synthetic Investment Product 0311,Retirement Product,GBP,Low,Maturity,Simulated Vendor B,Validated,INV00311,GBP
+312,Synthetic Investment Product 0312,Retirement Product,INR,High,Growth,Internal Master,Validated,INV00312,INR
+313,Synthetic Investment Product 0313,Retirement Product,GBP,High,Launch,Internal Master,Validated,INV00313,GBP
+314,Synthetic Investment Product 0314,Retirement Product,GBP,High,Growth,Simulated Vendor B,Validated,INV00314,GBP
+315,Synthetic Investment Product 0315,Mutual Fund,EUR,High,Maturity,Simulated Vendor B,Review Required,INV00315,USD
+316,Synthetic Investment Product 0316,Market-Linked Investment,INR,High,Retirement,Simulated Vendor A,Validated,INV00316,INR
+317,Synthetic Investment Product 0317,Mutual Fund,INR,Medium,Retirement,Simulated Vendor A,Validated,INV00317,INR
+318,Synthetic Investment Product 0318,Closed-End Fund,INR,Medium,Maturity,Simulated Vendor B,Review Required,INV00318,USD
+319,Synthetic Investment Product 0319,Closed-End Fund,EUR,Low,Maturity,Simulated Vendor B,Validated,INV00319,EUR
+320,Synthetic Investment Product 0320,Closed-End Fund,INR,Medium,Launch,Simulated Vendor A,Validated,INV00320,INR
+321,Synthetic Investment Product 0321,ETF,USD,Low,Maturity,Simulated Vendor A,Validated,INV00321,USD
+322,Synthetic Investment Product 0322,Market-Linked Investment,INR,Low,Maturity,Simulated Vendor B,Validated,INV00322,INR
+323,Synthetic Investment Product 0323,ETF,INR,Medium,Retirement,Simulated Vendor A,Validated,INV00323,INR
+324,Synthetic Investment Product 0324,Market-Linked Investment,USD,Low,Retirement,Simulated Vendor B,Validated,INV00324,USD
+325,Synthetic Investment Product 0325,ETF,INR,High,Maturity,Internal Master,Validated,INV00325,INR
+326,Synthetic Investment Product 0326,Market-Linked Investment,EUR,Medium,Launch,Internal Master,Validated,INV00326,EUR
+327,Synthetic Investment Product 0327,Closed-End Fund,GBP,Medium,Maturity,Internal Master,Validated,INV00327,GBP
+328,Synthetic Investment Product 0328,Retirement Product,INR,Medium,Maturity,Internal Master,Validated,INV00328,INR
+329,Synthetic Investment Product 0329,Market-Linked Investment,GBP,High,Launch,Internal Master,Review Required,INV00329,USD
+330,Synthetic Investment Product 0330,Market-Linked Investment,GBP,Medium,Maturity,Internal Master,Validated,INV00330,GBP
+331,Synthetic Investment Product 0331,Retirement Product,EUR,High,Launch,Internal Master,Validated,INV00331,EUR
+332,Synthetic Investment Product 0332,Closed-End Fund,EUR,High,Retirement,Internal Master,Validated,INV00332,EUR
+333,Synthetic Investment Product 0333,Retirement Product,INR,Medium,Maturity,Internal Master,Validated,INV00333,INR
+334,Synthetic Investment Product 0334,Retirement Product,GBP,High,Maturity,Simulated Vendor B,Validated,INV00334,GBP
+335,Synthetic Investment Product 0335,Retirement Product,EUR,High,Maturity,Simulated Vendor A,Validated,INV00335,EUR
+336,Synthetic Investment Product 0336,Closed-End Fund,GBP,High,Launch,Simulated Vendor A,Validated,INV00336,GBP
+337,Synthetic Investment Product 0337,Mutual Fund,EUR,Medium,Growth,Simulated Vendor B,Validated,INV00337,EUR
+338,Synthetic Investment Product 0338,Market-Linked Investment,INR,High,Retirement,Internal Master,Validated,INV00338,INR
+339,Synthetic Investment Product 0339,ETF,USD,High,Launch,Internal Master,Validated,INV00339,USD
+340,Synthetic Investment Product 0340,Closed-End Fund,EUR,Low,Retirement,Simulated Vendor B,Validated,INV00340,EUR
+341,Synthetic Investment Product 0341,Retirement Product,EUR,High,Launch,Simulated Vendor B,Validated,INV00341,EUR
+342,Synthetic Investment Product 0342,ETF,GBP,High,Retirement,Simulated Vendor B,Validated,INV00342,GBP
+343,Synthetic Investment Product 0343,ETF,EUR,High,Maturity,Simulated Vendor B,Validated,INV00343,EUR
+344,Synthetic Investment Product 0344,Closed-End Fund,EUR,Low,Growth,Simulated Vendor A,Validated,INV00344,EUR
+345,Synthetic Investment Product 0345,ETF,GBP,Medium,Growth,Simulated Vendor B,Validated,INV00345,GBP
+346,Synthetic Investment Product 0346,Closed-End Fund,EUR,Medium,Maturity,Simulated Vendor A,Validated,INV00346,EUR
+347,Synthetic Investment Product 0347,Retirement Product,EUR,Medium,Maturity,Internal Master,Validated,INV00347,EUR
+348,Synthetic Investment Product 0348,Closed-End Fund,USD,Medium,Retirement,Simulated Vendor B,Validated,INV00348,USD
+349,Synthetic Investment Product 0349,Market-Linked Investment,INR,Low,Maturity,Simulated Vendor B,Validated,INV00349,INR
+350,Synthetic Investment Product 0350,ETF,USD,High,Growth,Internal Master,Validated,INV00350,USD
+351,Synthetic Investment Product 0351,Retirement Product,INR,High,Growth,Internal Master,Validated,INV00351,INR
+352,Synthetic Investment Product 0352,Closed-End Fund,EUR,Low,Growth,Internal Master,Review Required,INV00352,USD
+353,Synthetic Investment Product 0353,ETF,EUR,High,Retirement,Simulated Vendor A,Validated,INV00353,EUR
+354,Synthetic Investment Product 0354,Closed-End Fund,GBP,Medium,Launch,Internal Master,Validated,INV00354,GBP
+355,Synthetic Investment Product 0355,ETF,USD,Low,Retirement,Internal Master,Validated,INV00355,USD
+356,Synthetic Investment Product 0356,Mutual Fund,EUR,Medium,Growth,Simulated Vendor B,Review Required,INV00356,USD
+357,Synthetic Investment Product 0357,Closed-End Fund,USD,Low,Maturity,Simulated Vendor B,Validated,INV00357,USD
+358,Synthetic Investment Product 0358,Closed-End Fund,GBP,Medium,Retirement,Internal Master,Validated,INV00358,GBP
+359,Synthetic Investment Product 0359,Market-Linked Investment,GBP,Low,Launch,Simulated Vendor A,Validated,INV00359,GBP
+360,Synthetic Investment Product 0360,Market-Linked Investment,GBP,High,Growth,Internal Master,Validated,INV00360,GBP
+361,Synthetic Investment Product 0361,Closed-End Fund,INR,Low,Retirement,Simulated Vendor A,Validated,INV00361,INR
+362,Synthetic Investment Product 0362,Mutual Fund,EUR,High,Launch,Internal Master,Review Required,INV00362,USD
+363,Synthetic Investment Product 0363,Market-Linked Investment,GBP,Low,Launch,Simulated Vendor A,Validated,INV00363,GBP
+364,Synthetic Investment Product 0364,Market-Linked Investment,GBP,Medium,Maturity,Simulated Vendor B,Validated,INV00364,GBP
+365,Synthetic Investment Product 0365,Mutual Fund,GBP,High,Maturity,Simulated Vendor B,Validated,INV00365,GBP
+366,Synthetic Investment Product 0366,Mutual Fund,EUR,Medium,Growth,Simulated Vendor A,Validated,INV00366,EUR
+367,Synthetic Investment Product 0367,Closed-End Fund,USD,High,Maturity,Simulated Vendor A,Validated,INV00367,USD
+368,Synthetic Investment Product 0368,ETF,INR,Medium,Growth,Simulated Vendor A,Validated,INV00368,INR
+369,Synthetic Investment Product 0369,Retirement Product,GBP,Medium,Retirement,Simulated Vendor B,Validated,INV00369,GBP
+370,Synthetic Investment Product 0370,ETF,INR,High,Launch,Simulated Vendor B,Validated,INV00370,INR
+371,Synthetic Investment Product 0371,Closed-End Fund,USD,High,Launch,Internal Master,Validated,INV00371,USD
+372,Synthetic Investment Product 0372,Retirement Product,INR,High,Growth,Internal Master,Validated,INV00372,INR
+373,Synthetic Investment Product 0373,Retirement Product,EUR,Low,Growth,Simulated Vendor B,Validated,INV00373,EUR
+374,Synthetic Investment Product 0374,Mutual Fund,EUR,Low,Retirement,Internal Master,Validated,INV00374,EUR
+375,Synthetic Investment Product 0375,Market-Linked Investment,USD,High,Retirement,Simulated Vendor B,Validated,INV00375,USD
+376,Synthetic Investment Product 0376,Mutual Fund,EUR,Medium,Launch,Simulated Vendor B,Validated,INV00376,EUR
+377,Synthetic Investment Product 0377,Mutual Fund,USD,Medium,Maturity,Simulated Vendor B,Validated,INV00377,USD
+378,Synthetic Investment Product 0378,Mutual Fund,USD,Medium,Launch,Simulated Vendor A,Validated,INV00378,USD
+379,Synthetic Investment Product 0379,ETF,EUR,Medium,Retirement,Simulated Vendor A,Validated,INV00379,EUR
+380,Synthetic Investment Product 0380,Market-Linked Investment,EUR,Low,Growth,Simulated Vendor B,Validated,INV00380,EUR
+381,Synthetic Investment Product 0381,Mutual Fund,INR,High,Retirement,Simulated Vendor B,Validated,INV00381,INR
+382,Synthetic Investment Product 0382,ETF,USD,Low,Maturity,Simulated Vendor A,Validated,INV00382,USD
+383,Synthetic Investment Product 0383,Retirement Product,EUR,High,Retirement,Internal Master,Validated,INV00383,EUR
+384,Synthetic Investment Product 0384,Closed-End Fund,INR,Medium,Growth,Simulated Vendor B,Validated,INV00384,INR
+385,Synthetic Investment Product 0385,Mutual Fund,EUR,High,Launch,Internal Master,Validated,INV00385,EUR
+386,Synthetic Investment Product 0386,Mutual Fund,USD,Medium,Launch,Internal Master,Validated,INV00386,USD
+387,Synthetic Investment Product 0387,Market-Linked Investment,EUR,Low,Growth,Internal Master,Validated,INV00387,EUR
+388,Synthetic Investment Product 0388,Closed-End Fund,INR,High,Maturity,Simulated Vendor B,Validated,INV00388,INR
+389,Synthetic Investment Product 0389,Closed-End Fund,INR,Medium,Growth,Simulated Vendor B,Validated,INV00389,INR
+390,Synthetic Investment Product 0390,Market-Linked Investment,GBP,Medium,Launch,Simulated Vendor B,Review Required,INV00390,USD
+391,Synthetic Investment Product 0391,ETF,EUR,High,Retirement,Internal Master,Review Required,INV00391,USD
+392,Synthetic Investment Product 0392,Market-Linked Investment,GBP,High,Retirement,Simulated Vendor A,Validated,INV00392,GBP
+393,Synthetic Investment Product 0393,Market-Linked Investment,INR,High,Retirement,Internal Master,Validated,INV00393,INR
+394,Synthetic Investment Product 0394,Closed-End Fund,INR,Medium,Launch,Simulated Vendor B,Validated,INV00394,INR
+395,Synthetic Investment Product 0395,Market-Linked Investment,INR,Medium,Growth,Simulated Vendor A,Validated,INV00395,INR
+396,Synthetic Investment Product 0396,Mutual Fund,EUR,Medium,Launch,Simulated Vendor B,Validated,INV00396,EUR
+397,Synthetic Investment Product 0397,ETF,USD,Medium,Retirement,Simulated Vendor B,Validated,INV00397,USD
+398,Synthetic Investment Product 0398,Mutual Fund,USD,Low,Growth,Simulated Vendor A,Validated,INV00398,USD
+399,Synthetic Investment Product 0399,Closed-End Fund,GBP,Low,Growth,Internal Master,Review Required,INV00399,USD
+400,Synthetic Investment Product 0400,Mutual Fund,EUR,Low,Growth,Simulated Vendor A,Validated,INV00400,EUR
+401,Synthetic Investment Product 0401,Retirement Product,GBP,Medium,Retirement,Simulated Vendor A,Validated,INV00401,GBP
+402,Synthetic Investment Product 0402,Closed-End Fund,GBP,Medium,Maturity,Simulated Vendor B,Validated,INV00402,GBP
+403,Synthetic Investment Product 0403,Market-Linked Investment,USD,High,Retirement,Simulated Vendor A,Validated,INV00403,USD
+404,Synthetic Investment Product 0404,Closed-End Fund,GBP,Medium,Launch,Simulated Vendor B,Validated,INV00404,GBP
+405,Synthetic Investment Product 0405,ETF,USD,Medium,Retirement,Simulated Vendor A,Validated,INV00405,USD
+406,Synthetic Investment Product 0406,Closed-End Fund,INR,Medium,Growth,Simulated Vendor A,Validated,INV00406,INR
+407,Synthetic Investment Product 0407,Closed-End Fund,GBP,Medium,Retirement,Simulated Vendor A,Validated,INV00407,GBP
+408,Synthetic Investment Product 0408,Closed-End Fund,INR,Low,Retirement,Internal Master,Validated,INV00408,INR
+409,Synthetic Investment Product 0409,Retirement Product,USD,High,Launch,Internal Master,Review Required,INV00409,EUR
+410,Synthetic Investment Product 0410,Mutual Fund,USD,Medium,Growth,Simulated Vendor B,Validated,INV00410,USD
+411,Synthetic Investment Product 0411,ETF,USD,Low,Retirement,Simulated Vendor A,Validated,INV00411,USD
+412,Synthetic Investment Product 0412,Retirement Product,EUR,High,Retirement,Internal Master,Validated,INV00412,EUR
+413,Synthetic Investment Product 0413,Retirement Product,EUR,Low,Launch,Simulated Vendor B,Validated,INV00413,EUR
+414,Synthetic Investment Product 0414,Retirement Product,GBP,Low,Retirement,Internal Master,Validated,INV00414,GBP
+415,Synthetic Investment Product 0415,Mutual Fund,INR,Low,Growth,Simulated Vendor B,Validated,INV00415,INR
+416,Synthetic Investment Product 0416,Closed-End Fund,GBP,Medium,Launch,Simulated Vendor A,Review Required,INV00416,USD
+417,Synthetic Investment Product 0417,Market-Linked Investment,INR,High,Growth,Simulated Vendor A,Validated,INV00417,INR
+418,Synthetic Investment Product 0418,Mutual Fund,USD,Low,Retirement,Simulated Vendor A,Validated,INV00418,USD
+419,Synthetic Investment Product 0419,Market-Linked Investment,USD,High,Launch,Simulated Vendor B,Validated,INV00419,USD
+420,Synthetic Investment Product 0420,Market-Linked Investment,EUR,High,Maturity,Simulated Vendor B,Review Required,INV00420,USD
+421,Synthetic Investment Product 0421,Mutual Fund,USD,Low,Growth,Simulated Vendor B,Validated,INV00421,USD
+422,Synthetic Investment Product 0422,Market-Linked Investment,GBP,Low,Launch,Simulated Vendor B,Validated,INV00422,GBP
+423,Synthetic Investment Product 0423,Retirement Product,USD,Low,Maturity,Internal Master,Review Required,INV00423,EUR
+424,Synthetic Investment Product 0424,Retirement Product,INR,High,Retirement,Internal Master,Validated,INV00424,INR
+425,Synthetic Investment Product 0425,Retirement Product,INR,High,Retirement,Simulated Vendor B,Validated,INV00425,INR
+426,Synthetic Investment Product 0426,Closed-End Fund,EUR,High,Growth,Simulated Vendor B,Validated,INV00426,EUR
+427,Synthetic Investment Product 0427,Retirement Product,GBP,Low,Launch,Simulated Vendor A,Validated,INV00427,GBP
+428,Synthetic Investment Product 0428,Mutual Fund,GBP,High,Retirement,Simulated Vendor A,Validated,INV00428,GBP
+429,Synthetic Investment Product 0429,Closed-End Fund,EUR,Medium,Growth,Simulated Vendor A,Validated,INV00429,EUR
+430,Synthetic Investment Product 0430,Market-Linked Investment,EUR,Low,Retirement,Internal Master,Validated,INV00430,EUR
+431,Synthetic Investment Product 0431,Closed-End Fund,INR,High,Launch,Internal Master,Validated,INV00431,INR
+432,Synthetic Investment Product 0432,Market-Linked Investment,INR,High,Retirement,Simulated Vendor A,Validated,INV00432,INR
+433,Synthetic Investment Product 0433,Mutual Fund,USD,Medium,Retirement,Simulated Vendor A,Validated,INV00433,USD
+434,Synthetic Investment Product 0434,Mutual Fund,INR,Low,Growth,Simulated Vendor A,Validated,INV00434,INR
+435,Synthetic Investment Product 0435,Retirement Product,EUR,Low,Launch,Internal Master,Validated,INV00435,EUR
+436,Synthetic Investment Product 0436,Mutual Fund,GBP,Medium,Launch,Simulated Vendor A,Validated,INV00436,GBP
+437,Synthetic Investment Product 0437,Mutual Fund,INR,High,Growth,Simulated Vendor B,Validated,INV00437,INR
+438,Synthetic Investment Product 0438,ETF,GBP,Medium,Maturity,Simulated Vendor A,Validated,INV00438,GBP
+439,Synthetic Investment Product 0439,ETF,EUR,Medium,Retirement,Simulated Vendor A,Validated,INV00439,EUR
+440,Synthetic Investment Product 0440,Mutual Fund,GBP,Medium,Growth,Simulated Vendor B,Validated,INV00440,GBP
+441,Synthetic Investment Product 0441,Retirement Product,INR,Medium,Launch,Internal Master,Validated,INV00441,INR
+442,Synthetic Investment Product 0442,Market-Linked Investment,GBP,High,Retirement,Simulated Vendor A,Validated,INV00442,GBP
+443,Synthetic Investment Product 0443,Market-Linked Investment,INR,Medium,Maturity,Simulated Vendor B,Review Required,INV00443,USD
+444,Synthetic Investment Product 0444,ETF,EUR,Medium,Growth,Simulated Vendor A,Review Required,INV00444,USD
+445,Synthetic Investment Product 0445,Closed-End Fund,EUR,High,Growth,Simulated Vendor A,Validated,INV00445,EUR
+446,Synthetic Investment Product 0446,Market-Linked Investment,GBP,Low,Growth,Simulated Vendor B,Review Required,INV00446,USD
+447,Synthetic Investment Product 0447,ETF,USD,High,Retirement,Simulated Vendor B,Validated,INV00447,USD
+448,Synthetic Investment Product 0448,Closed-End Fund,USD,Medium,Retirement,Internal Master,Validated,INV00448,USD
+449,Synthetic Investment Product 0449,ETF,GBP,High,Growth,Simulated Vendor B,Validated,INV00449,GBP
+450,Synthetic Investment Product 0450,Market-Linked Investment,USD,Medium,Retirement,Simulated Vendor B,Validated,INV00450,USD
+451,Synthetic Investment Product 0451,Retirement Product,EUR,High,Launch,Simulated Vendor A,Validated,INV00451,EUR
+452,Synthetic Investment Product 0452,Retirement Product,USD,Low,Growth,Simulated Vendor B,Validated,INV00452,USD
+453,Synthetic Investment Product 0453,ETF,USD,High,Retirement,Simulated Vendor A,Review Required,INV00453,EUR
+454,Synthetic Investment Product 0454,Market-Linked Investment,USD,Low,Launch,Simulated Vendor A,Validated,INV00454,USD
+455,Synthetic Investment Product 0455,Retirement Product,INR,Medium,Maturity,Simulated Vendor A,Validated,INV00455,INR
+456,Synthetic Investment Product 0456,Retirement Product,INR,Medium,Launch,Simulated Vendor A,Validated,INV00456,INR
+457,Synthetic Investment Product 0457,Market-Linked Investment,USD,Low,Growth,Simulated Vendor A,Validated,INV00457,USD
+458,Synthetic Investment Product 0458,Market-Linked Investment,INR,High,Retirement,Simulated Vendor A,Validated,INV00458,INR
+459,Synthetic Investment Product 0459,Market-Linked Investment,EUR,Medium,Launch,Simulated Vendor A,Validated,INV00459,EUR
+460,Synthetic Investment Product 0460,Mutual Fund,USD,Medium,Launch,Simulated Vendor B,Validated,INV00460,USD
+461,Synthetic Investment Product 0461,ETF,INR,High,Growth,Simulated Vendor A,Validated,INV00461,INR
+462,Synthetic Investment Product 0462,Market-Linked Investment,INR,Medium,Growth,Internal Master,Validated,INV00462,INR
+463,Synthetic Investment Product 0463,Market-Linked Investment,EUR,Low,Growth,Simulated Vendor A,Validated,INV00463,EUR
+464,Synthetic Investment Product 0464,Market-Linked Investment,USD,High,Growth,Internal Master,Validated,INV00464,USD
+465,Synthetic Investment Product 0465,Mutual Fund,USD,High,Growth,Simulated Vendor A,Validated,INV00465,USD
+466,Synthetic Investment Product 0466,Market-Linked Investment,USD,Medium,Retirement,Simulated Vendor B,Review Required,INV00466,EUR
+467,Synthetic Investment Product 0467,Closed-End Fund,EUR,High,Retirement,Simulated Vendor B,Validated,INV00467,EUR
+468,Synthetic Investment Product 0468,Closed-End Fund,EUR,High,Growth,Simulated Vendor B,Validated,INV00468,EUR
+469,Synthetic Investment Product 0469,Closed-End Fund,USD,High,Growth,Simulated Vendor A,Validated,INV00469,USD
+470,Synthetic Investment Product 0470,Closed-End Fund,USD,Low,Maturity,Simulated Vendor B,Validated,INV00470,USD
+471,Synthetic Investment Product 0471,Market-Linked Investment,EUR,High,Growth,Simulated Vendor B,Validated,INV00471,EUR
+472,Synthetic Investment Product 0472,ETF,EUR,High,Growth,Simulated Vendor B,Validated,INV00472,EUR
+473,Synthetic Investment Product 0473,Closed-End Fund,INR,Low,Maturity,Simulated Vendor A,Validated,INV00473,INR
+474,Synthetic Investment Product 0474,Closed-End Fund,USD,Medium,Growth,Internal Master,Validated,INV00474,USD
+475,Synthetic Investment Product 0475,Retirement Product,EUR,Medium,Retirement,Simulated Vendor A,Validated,INV00475,EUR
+476,Synthetic Investment Product 0476,Market-Linked Investment,EUR,Low,Launch,Simulated Vendor B,Validated,INV00476,EUR
+477,Synthetic Investment Product 0477,ETF,GBP,Low,Maturity,Internal Master,Validated,INV00477,GBP
+478,Synthetic Investment Product 0478,ETF,EUR,High,Retirement,Simulated Vendor B,Validated,INV00478,EUR
+479,Synthetic Investment Product 0479,Retirement Product,USD,Medium,Maturity,Simulated Vendor B,Validated,INV00479,USD
+480,Synthetic Investment Product 0480,Mutual Fund,EUR,High,Growth,Simulated Vendor A,Validated,INV00480,EUR
+481,Synthetic Investment Product 0481,ETF,GBP,Low,Retirement,Simulated Vendor A,Validated,INV00481,GBP
+482,Synthetic Investment Product 0482,Mutual Fund,EUR,Low,Growth,Internal Master,Validated,INV00482,EUR
+483,Synthetic Investment Product 0483,Retirement Product,GBP,High,Retirement,Internal Master,Validated,INV00483,GBP
+484,Synthetic Investment Product 0484,ETF,INR,Low,Maturity,Simulated Vendor B,Validated,INV00484,INR
+485,Synthetic Investment Product 0485,Retirement Product,INR,Medium,Maturity,Simulated Vendor A,Validated,INV00485,INR
+486,Synthetic Investment Product 0486,Retirement Product,USD,Low,Retirement,Internal Master,Review Required,INV00486,EUR
+487,Synthetic Investment Product 0487,ETF,INR,Low,Growth,Simulated Vendor B,Validated,INV00487,INR
+488,Synthetic Investment Product 0488,ETF,EUR,Medium,Growth,Simulated Vendor B,Validated,INV00488,EUR
+489,Synthetic Investment Product 0489,Market-Linked Investment,EUR,Medium,Launch,Simulated Vendor B,Validated,INV00489,EUR
+490,Synthetic Investment Product 0490,Mutual Fund,EUR,High,Maturity,Simulated Vendor B,Validated,INV00490,EUR
+491,Synthetic Investment Product 0491,Closed-End Fund,EUR,Medium,Maturity,Simulated Vendor B,Validated,INV00491,EUR
+492,Synthetic Investment Product 0492,Mutual Fund,EUR,High,Maturity,Internal Master,Validated,INV00492,EUR
+493,Synthetic Investment Product 0493,Market-Linked Investment,INR,Medium,Growth,Simulated Vendor A,Validated,INV00493,INR
+494,Synthetic Investment Product 0494,Closed-End Fund,GBP,High,Growth,Simulated Vendor B,Validated,INV00494,GBP
+495,Synthetic Investment Product 0495,Closed-End Fund,USD,Low,Launch,Simulated Vendor B,Validated,INV00495,USD
+496,Synthetic Investment Product 0496,Market-Linked Investment,USD,Low,Growth,Simulated Vendor A,Validated,INV00496,USD
+497,Synthetic Investment Product 0497,Market-Linked Investment,INR,High,Growth,Simulated Vendor B,Validated,INV00497,INR
+498,Synthetic Investment Product 0498,Closed-End Fund,USD,High,Maturity,Simulated Vendor A,Validated,INV00498,USD
+499,Synthetic Investment Product 0499,ETF,USD,Medium,Maturity,Simulated Vendor B,Validated,INV00499,USD
+500,Synthetic Investment Product 0500,ETF,EUR,High,Launch,Simulated Vendor B,Validated,INV00500,EUR

@@ -1,0 +1,61 @@
+initiative_id,project_id,initiative_name,quarter,lifecycle_phase,status,business_value_score,effort_score,priority_score,priority_rank
+51,17,Product Performance Analytics / Reporting,2025-Q2,Development,In Progress,9,1,9.00,1
+28,10,Retirement Product Integration / Mapping,2025-Q1,Discovery,Planned,9,1,9.00,1
+60,20,Enterprise Reporting Automation / Reporting,2025-Q4,Development,In Progress,8,1,8.00,2
+30,10,Retirement Product Integration / Reporting,2025-Q3,Measurement,Delivered,8,1,8.00,2
+20,7,Advisory Platform Enhancement / Controls,2025-Q4,Measurement,Delivered,6,1,6.00,3
+1,1,Investment Reference Data Standardisation / Mapping,2025-Q2,Development,In Progress,5,1,5.00,4
+40,14,Investment Product Catalogue / Mapping,2025-Q4,Discovery,Planned,10,2,5.00,4
+19,7,Advisory Platform Enhancement / Mapping,2025-Q1,Measurement,Delivered,10,2,5.00,4
+23,8,Operational Risk Dashboard / Controls,2025-Q1,Discovery,Planned,4,1,4.00,5
+13,5,Mutual Fund Reference Data Integration / Mapping,2025-Q1,Discovery,Planned,7,2,3.50,6
+58,20,Enterprise Reporting Automation / Mapping,2025-Q4,Discovery,Planned,6,2,3.00,7
+15,5,Mutual Fund Reference Data Integration / Reporting,2025-Q2,Discovery,Planned,3,1,3.00,7
+10,4,Data Quality Control Automation / Mapping,2025-Q2,Discovery,Planned,5,2,2.50,8
+38,13,Vendor Data Reconciliation / Controls,2025-Q1,Measurement,Delivered,5,2,2.50,8
+36,12,Regulatory Reporting Improvement / Reporting,2025-Q1,Development,In Progress,5,2,2.50,8
+48,16,Data Governance Framework / Reporting,2025-Q4,Development,In Progress,5,2,2.50,8
+53,18,Platform Access Controls / Controls,2025-Q4,Measurement,Delivered,9,4,2.25,9
+44,15,Digital Client Journey Improvement / Controls,2025-Q3,Development,In Progress,4,2,2.00,10
+31,11,Client Account Services Automation / Mapping,2025-Q3,Development,In Progress,10,5,2.00,10
+6,2,ETF Product Platform Enhancement / Reporting,2025-Q1,Measurement,Delivered,2,1,2.00,10
+21,7,Advisory Platform Enhancement / Reporting,2025-Q4,Discovery,Planned,6,3,2.00,10
+25,9,Product Lifecycle Optimisation / Mapping,2025-Q1,Measurement,Delivered,7,4,1.75,11
+12,4,Data Quality Control Automation / Reporting,2025-Q1,Measurement,Delivered,7,4,1.75,11
+47,16,Data Governance Framework / Controls,2025-Q4,Measurement,Delivered,6,4,1.50,12
+54,18,Platform Access Controls / Reporting,2025-Q1,Discovery,Planned,3,2,1.50,12
+50,17,Product Performance Analytics / Controls,2025-Q1,Development,In Progress,3,2,1.50,12
+18,6,Portfolio Reporting Modernisation / Reporting,2025-Q1,Development,In Progress,7,5,1.40,13
+33,11,Client Account Services Automation / Reporting,2025-Q2,Measurement,Delivered,4,3,1.33,14
+46,16,Data Governance Framework / Mapping,2025-Q1,Development,In Progress,8,6,1.33,14
+8,3,Client Onboarding Transformation / Controls,2025-Q3,Measurement,Delivered,9,7,1.29,15
+32,11,Client Account Services Automation / Controls,2025-Q2,Development,In Progress,10,8,1.25,16
+26,9,Product Lifecycle Optimisation / Controls,2025-Q3,Development,In Progress,6,5,1.20,17
+39,13,Vendor Data Reconciliation / Reporting,2025-Q1,Measurement,Delivered,7,6,1.17,18
+43,15,Digital Client Journey Improvement / Mapping,2025-Q3,Development,In Progress,7,6,1.17,18
+24,8,Operational Risk Dashboard / Reporting,2025-Q4,Development,In Progress,3,3,1.00,19
+29,10,Retirement Product Integration / Controls,2025-Q4,Development,In Progress,5,5,1.00,19
+16,6,Portfolio Reporting Modernisation / Mapping,2025-Q2,Development,In Progress,9,9,1.00,19
+37,13,Vendor Data Reconciliation / Mapping,2025-Q2,Discovery,Planned,7,8,0.88,20
+11,4,Data Quality Control Automation / Controls,2025-Q2,Measurement,Delivered,6,7,0.86,21
+42,14,Investment Product Catalogue / Reporting,2025-Q1,Measurement,Delivered,3,4,0.75,22
+55,19,Workflow Process Simplification / Mapping,2025-Q1,Discovery,Planned,3,4,0.75,22
+45,15,Digital Client Journey Improvement / Reporting,2025-Q2,Measurement,Delivered,2,3,0.67,23
+17,6,Portfolio Reporting Modernisation / Controls,2025-Q3,Development,In Progress,3,5,0.60,24
+22,8,Operational Risk Dashboard / Mapping,2025-Q3,Measurement,Delivered,2,4,0.50,25
+2,1,Investment Reference Data Standardisation / Controls,2025-Q2,Development,In Progress,2,4,0.50,25
+57,19,Workflow Process Simplification / Reporting,2025-Q3,Discovery,Planned,2,4,0.50,25
+49,17,Product Performance Analytics / Mapping,2025-Q1,Measurement,Delivered,5,10,0.50,25
+34,12,Regulatory Reporting Improvement / Mapping,2025-Q1,Discovery,Planned,4,9,0.44,26
+4,2,ETF Product Platform Enhancement / Mapping,2025-Q1,Development,In Progress,3,7,0.43,27
+5,2,ETF Product Platform Enhancement / Controls,2025-Q4,Measurement,Delivered,3,8,0.38,28
+59,20,Enterprise Reporting Automation / Controls,2025-Q1,Discovery,Planned,3,10,0.30,29
+3,1,Investment Reference Data Standardisation / Reporting,2025-Q4,Measurement,Delivered,2,9,0.22,30
+27,9,Product Lifecycle Optimisation / Reporting,2025-Q1,Development,In Progress,2,9,0.22,30
+9,3,Client Onboarding Transformation / Reporting,2025-Q4,Development,In Progress,2,9,0.22,30
+41,14,Investment Product Catalogue / Controls,2025-Q2,Development,In Progress,2,10,0.20,31
+56,19,Workflow Process Simplification / Controls,2025-Q4,Measurement,Delivered,2,10,0.20,31
+14,5,Mutual Fund Reference Data Integration / Controls,2025-Q4,Measurement,Delivered,1,5,0.20,31
+35,12,Regulatory Reporting Improvement / Controls,2025-Q3,Measurement,Delivered,1,6,0.17,32
+52,18,Platform Access Controls / Mapping,2025-Q3,Discovery,Planned,1,7,0.14,33
+7,3,Client Onboarding Transformation / Mapping,2025-Q3,Discovery,Planned,1,7,0.14,33

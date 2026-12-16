@@ -1,0 +1,16 @@
+product_type,reference_source,total_products,validated,exceptions,quality_pct
+Mutual Fund,Internal Master,29,26,3,89.66
+ETF,Simulated Vendor B,25,25,0,100.00
+Retirement Product,Simulated Vendor B,34,34,0,100.00
+Mutual Fund,Simulated Vendor A,25,25,0,100.00
+ETF,Simulated Vendor A,35,32,3,91.43
+Closed-End Fund,Simulated Vendor B,39,35,4,89.74
+Market-Linked Investment,Simulated Vendor B,33,28,5,84.85
+Closed-End Fund,Internal Master,36,33,3,91.67
+Closed-End Fund,Simulated Vendor A,39,36,3,92.31
+Retirement Product,Simulated Vendor A,34,32,2,94.12
+Market-Linked Investment,Internal Master,26,24,2,92.31
+ETF,Internal Master,27,22,5,81.48
+Mutual Fund,Simulated Vendor B,44,42,2,95.45
+Retirement Product,Internal Master,35,30,5,85.71
+Market-Linked Investment,Simulated Vendor A,39,38,1,97.44

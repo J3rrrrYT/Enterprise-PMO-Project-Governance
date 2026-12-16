@@ -1,0 +1,21 @@
+project_id,project_name,workstream,planned_cost,actual_cost,cost_variance,variance_pct,ledger_currency,completion_pct,overdue,high_risks,pass_pct,rag_status
+1,Investment Reference Data Standardisation,Technology,7400000.00,7287029.15,-112970.85,-1.53,INR,80.00,2,0,55.00,Amber
+2,ETF Product Platform Enhancement,Controls,5300000.00,5356966.44,56966.44,1.07,INR,60.00,4,0,80.00,Red
+3,Client Onboarding Transformation,Data,13300000.00,12692909.61,-607090.39,-4.56,INR,60.00,4,0,65.00,Red
+4,Data Quality Control Automation,Data,10700000.00,10573132.70,-126867.30,-1.19,INR,90.00,1,0,95.00,Green
+5,Mutual Fund Reference Data Integration,Technology,5300000.00,5328056.57,28056.57,0.53,INR,90.00,1,0,60.00,Green
+6,Portfolio Reporting Modernisation,Technology,7800000.00,7029503.25,-770496.75,-9.88,INR,70.00,3,0,70.00,Amber
+7,Advisory Platform Enhancement,Data,4600000.00,4897834.65,297834.65,6.47,INR,80.00,2,1,65.00,Amber
+8,Operational Risk Dashboard,Operations,11400000.00,10913230.96,-486769.04,-4.27,INR,80.00,2,0,95.00,Amber
+9,Product Lifecycle Optimisation,Product,11700000.00,12135443.32,435443.32,3.72,INR,80.00,2,0,60.00,Amber
+10,Retirement Product Integration,Data,5600000.00,5752891.26,152891.26,2.73,INR,40.00,6,0,75.00,Red
+11,Client Account Services Automation,Controls,2200000.00,2235862.91,35862.91,1.63,INR,60.00,4,0,75.00,Red
+12,Regulatory Reporting Improvement,Technology,6200000.00,6381940.89,181940.89,2.93,INR,80.00,2,0,70.00,Amber
+13,Vendor Data Reconciliation,Product,7400000.00,8047826.96,647826.96,8.75,INR,70.00,3,0,55.00,Amber
+14,Investment Product Catalogue,Product,13300000.00,13771844.45,471844.45,3.55,INR,90.00,1,0,80.00,Green
+15,Digital Client Journey Improvement,Product,4500000.00,4685787.76,185787.76,4.13,INR,70.00,3,0,65.00,Amber
+16,Data Governance Framework,Operations,11800000.00,11588768.65,-211231.35,-1.79,INR,90.00,1,1,65.00,Amber
+17,Product Performance Analytics,Product,10000000.00,9471100.48,-528899.52,-5.29,INR,90.00,1,0,75.00,Green
+18,Platform Access Controls,Data,9000000.00,9978270.04,978270.04,10.87,INR,60.00,4,0,90.00,Red
+19,Workflow Process Simplification,Data,9200000.00,9115314.91,-84685.09,-0.92,INR,80.00,2,0,65.00,Amber
+20,Enterprise Reporting Automation,Product,9700000.00,9624790.12,-75209.88,-0.78,INR,90.00,1,0,70.00,Green

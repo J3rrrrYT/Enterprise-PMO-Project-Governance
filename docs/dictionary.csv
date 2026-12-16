@@ -1,0 +1,19 @@
+Field,Type,Definition,Rule or owner
+product_id,Integer,Stable product key,Product owner assigns once
+product_name,Text,Synthetic catalogue label,Required
+product_type,Category,Mutual Fund | ETF | Closed-End Fund | Market-Linked Investment | Retirement Product,Data steward controls mapping
+currency,Code,Master denomination,USD | EUR | GBP | INR
+risk_category,Category,Synthetic product risk tier,Low | Medium | High
+lifecycle_stage,Category,Year-end servicing stage,Launch | Growth | Maturity | Retirement
+reference_source,Category,Origin of comparison snapshot,Internal Master | Simulated Vendor A | Simulated Vendor B
+quality_status,Category,Comparison disposition,Validated on match else Review Required
+feed_code,Text,Normalised identifier,INV plus five digit product key
+feed_currency,Code,Incoming denomination,Compare to master before promotion
+performance_id,Integer,Product observation key,Unique
+reporting_month,Date,First day of observation month,One per product per month in 2025
+eligible_users,Integer,Eligible accounts for that product,Positive
+active_users,Integer,Accounts engaging with product,Between zero and eligible
+transactions,Integer,Processed events,Activity can include views without events
+avg_processing_hours,Decimal,Mean event duration in hours,Weight by transactions
+data_exceptions,Integer,Events with processing defects,At most one flag per event
+satisfaction_score,Decimal,Monthly product rating out of five,Equal product-month weights

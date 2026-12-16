@@ -1,0 +1,21 @@
+project_id,project_name,workstream,approved_budget,priority,ledger_currency
+1,Investment Reference Data Standardisation,Technology,7400000,High,INR
+2,ETF Product Platform Enhancement,Controls,5300000,High,INR
+3,Client Onboarding Transformation,Data,13300000,High,INR
+4,Data Quality Control Automation,Data,10700000,Medium,INR
+5,Mutual Fund Reference Data Integration,Technology,5300000,High,INR
+6,Portfolio Reporting Modernisation,Technology,7800000,High,INR
+7,Advisory Platform Enhancement,Data,4600000,Medium,INR
+8,Operational Risk Dashboard,Operations,11400000,High,INR
+9,Product Lifecycle Optimisation,Product,11700000,Low,INR
+10,Retirement Product Integration,Data,5600000,Low,INR
+11,Client Account Services Automation,Controls,2200000,Low,INR
+12,Regulatory Reporting Improvement,Technology,6200000,Medium,INR
+13,Vendor Data Reconciliation,Product,7400000,Medium,INR
+14,Investment Product Catalogue,Product,13300000,High,INR
+15,Digital Client Journey Improvement,Product,4500000,High,INR
+16,Data Governance Framework,Operations,11800000,Medium,INR
+17,Product Performance Analytics,Product,10000000,High,INR
+18,Platform Access Controls,Data,9000000,High,INR
+19,Workflow Process Simplification,Data,9200000,Low,INR
+20,Enterprise Reporting Automation,Product,9700000,Low,INR
